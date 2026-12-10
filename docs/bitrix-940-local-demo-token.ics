@@ -10,7 +10,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250531T113000Z
 DTEND;VALUE=DATE-TIME:20250531T130000Z
 DTSTAMP:20250707T063000Z
-UID:70e6780b6089d27317f552e5c553809d@bitrix
+UID:4cd3d3587a2231e6b026087acb84849c@bitrix
 SUMMARY:Регулярное занятие театр-студия "Сверхзадачка"
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SA;UNTIL=20250712;WKST=MO
@@ -23,7 +23,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250527T130000Z
 DTEND;VALUE=DATE-TIME:20250527T170000Z
 DTSTAMP:20250707T062900Z
-UID:7069186b5a4a883719b1ec7755f756c8@bitrix
+UID:c93f5a8ee1324382da62f5bf44c6312b@bitrix
 SUMMARY:Регулярные занятия вокальная студия "ДНК"
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU;UNTIL=20250708;WKST=MO
@@ -36,7 +36,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250529T130000Z
 DTEND;VALUE=DATE-TIME:20250529T170000Z
 DTSTAMP:20250707T063000Z
-UID:a71d85fd933b649af56b97b88f910b20@bitrix
+UID:e9fe3b4fab10a1ed9b4a66b7ed2051ab@bitrix
 SUMMARY:Регулярные занятия вокальная студия "ДНК"
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TH;UNTIL=20250710;WKST=MO
@@ -49,7 +49,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250531T070000Z
 DTEND;VALUE=DATE-TIME:20250531T100000Z
 DTSTAMP:20250707T063000Z
-UID:8ab6ac6b0bf282d8a8d976ad0c740d65@bitrix
+UID:bf5116d10c8c51ca04ef4e68f2d787c6@bitrix
 SUMMARY:Регулярные занятия вокальная студия "ДНК"
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SA;UNTIL=20250712;WKST=MO
@@ -62,7 +62,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250526T130000Z
 DTEND;VALUE=DATE-TIME:20250526T150000Z
 DTSTAMP:20250610T093400Z
-UID:4af2b320fa609c6345cb6ce32934d8b7@bitrix
+UID:5f3fce22b1f8cfc616c94aed1bd51bc6@bitrix
 SUMMARY:Регулярные занятия Импров. Арктик
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=MO;UNTIL=20250623;WKST=MO
@@ -75,7 +75,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250528T130000Z
 DTEND;VALUE=DATE-TIME:20250528T150000Z
 DTSTAMP:20250707T081800Z
-UID:d0dafd5fe3d276813f63f7d946ae714f@bitrix
+UID:18df81acbae3b8d10221eaa6f59aba09@bitrix
 SUMMARY:Регулярные занятия Импров. Арктик
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=WE;UNTIL=20250716;WKST=MO
@@ -88,7 +88,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250531T110000Z
 DTEND;VALUE=DATE-TIME:20250531T140000Z
 DTSTAMP:20250707T063000Z
-UID:896f8891a2787c52b2f70737aa064baf@bitrix
+UID:0505c34053955fa393b665089ef97a45@bitrix
 SUMMARY:Регулярные занятия Импров. Арктик
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SA;UNTIL=20250712;WKST=MO
@@ -101,7 +101,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250622T140000Z
 DTEND;VALUE=DATE-TIME:20250622T153000Z
 DTSTAMP:20250618T003900Z
-UID:4c8931a53f633bec04c9d01be56a2bff@bitrix
+UID:76fd7eb8b5047ba374777ed7f4bfa84e@bitrix
 SUMMARY:Поэтический вечер "Сложи смыслы"/Зайкина
 DESCRIPTION:
 LOCATION:
@@ -113,7 +113,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250607T110000Z
 DTEND;VALUE=DATE-TIME:20250607T120000Z
 DTSTAMP:20250529T081100Z
-UID:246082441704382cf1ef8135dab77755@bitrix
+UID:435752195844c351086c59b20fc3ddda@bitrix
 SUMMARY:Лекции Канашовой/Лабунская
 DESCRIPTION:
 LOCATION:
@@ -125,7 +125,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250609T123000Z
 DTEND;VALUE=DATE-TIME:20250609T143000Z
 DTSTAMP:20250603T013900Z
-UID:b18298a2e7d319f6df04c4e19a598fd4@bitrix
+UID:024f4adbd28ea3e54bac4c50b88d6cc0@bitrix
 SUMMARY:благотворительное событие от ЗакСо // Шуклина
 DESCRIPTION:
 LOCATION:
@@ -137,7 +137,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250602T160000Z
 DTEND;VALUE=DATE-TIME:20250602T170000Z
 DTSTAMP:20250602T033600Z
-UID:92c84c054f5c836adad03c15a678c815@bitrix
+UID:b996cae90da84e06e187b6ebd81a92eb@bitrix
 SUMMARY:Программа адаптации // Новожилова / Работнёва
 DESCRIPTION:
 LOCATION:
@@ -149,7 +149,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250609T090000Z
 DTEND;VALUE=DATE-TIME:20250609T110000Z
 DTSTAMP:20250603T074100Z
-UID:11f16881b516d2ccd5d4576908aa9914@bitrix
+UID:bf4e086214d547cd06115fb1ac38291b@bitrix
 SUMMARY:Летний лагер. Do main pro
 DESCRIPTION:
 LOCATION:
@@ -161,7 +161,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250611T090000Z
 DTEND;VALUE=DATE-TIME:20250611T130000Z
 DTSTAMP:20250603T074200Z
-UID:91342e532a0ef07e3df6a13d79c96b23@bitrix
+UID:ea6dafec0f9a89c799b0dd69825bc3d6@bitrix
 SUMMARY:Летний лагер. Do main pro
 DESCRIPTION:
 LOCATION:
@@ -173,7 +173,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250613T090000Z
 DTEND;VALUE=DATE-TIME:20250613T130000Z
 DTSTAMP:20250603T074500Z
-UID:269c4291df9d281a24ccbd877945d673@bitrix
+UID:02883ab8640a3197288a46cb9060eb0b@bitrix
 SUMMARY:Летний лагер. Do main pro
 DESCRIPTION:
 LOCATION:
@@ -185,7 +185,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250612T040000Z
 DTEND;VALUE=DATE-TIME:20250612T160000Z
 DTSTAMP:20250604T045200Z
-UID:132da4846385f9eb2515dbb6ebcfd5cb@bitrix
+UID:d452715093c0b812af203b28b6d37098@bitrix
 SUMMARY:Кофе-брейки образовательного саммита "МЫ ВМЕСТЕ"
 DESCRIPTION:
 LOCATION:
@@ -197,7 +197,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250610T123000Z
 DTEND;VALUE=DATE-TIME:20250610T140000Z
 DTSTAMP:20250609T080000Z
-UID:f0f7acd07f9240cf1b388b36a84a6562@bitrix
+UID:dfd721b086500f79ed932e7a45251ba4@bitrix
 SUMMARY:Съёмка каталога работ ФТИ
 DESCRIPTION:
 LOCATION:
@@ -209,7 +209,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250701T110000Z
 DTEND;VALUE=DATE-TIME:20250701T180000Z
 DTSTAMP:20250617T014500Z
-UID:78785a89f17604a4a1cbdfd7f76bcd62@bitrix
+UID:c4ad2f101fa675bbf607b74d6ab29838@bitrix
 SUMMARY:Встреча губернатора//Конференция по утверждению ДАА в должности секретаря ЕР // Казанцева / Мальцева [Занят]
 DESCRIPTION:
 LOCATION:
@@ -221,7 +221,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250621T143000Z
 DTEND;VALUE=DATE-TIME:20250621T170000Z
 DTSTAMP:20250617T063000Z
-UID:efc17d55ee5ac2bd865394042607eafa@bitrix
+UID:7552e8b8057af264549385bcbad406f4@bitrix
 SUMMARY:Репетиция поэтического вечера "Сложи смыслы"
 DESCRIPTION:
 LOCATION:
@@ -233,7 +233,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250621T070000Z
 DTEND;VALUE=DATE-TIME:20250621T100000Z
 DTSTAMP:20250617T075900Z
-UID:677721724f931c47d176590a27ce5e05@bitrix
+UID:77ce1276ef6b7a2145f3895618cbb87c@bitrix
 SUMMARY:Большой вокальный интенсив. До 21 июня
 DESCRIPTION:
 LOCATION:
@@ -245,7 +245,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250620T050000Z
 DTEND;VALUE=DATE-TIME:20250620T180000Z
 DTSTAMP:20250618T013300Z
-UID:6b8c223efd432fdf25d648b5de3f4d43@bitrix
+UID:3beb258c6f0aedc290739b58c240480e@bitrix
 SUMMARY:Подготовка фуршета к выпускному
 DESCRIPTION:
 LOCATION:
@@ -257,7 +257,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250619T090000Z
 DTEND;VALUE=DATE-TIME:20250619T130000Z
 DTSTAMP:20250618T031500Z
-UID:93ee15ccc381997da393dac4648ab0b8@bitrix
+UID:77423e6b73e6015196fb8ba82bfa5942@bitrix
 SUMMARY:Летний лагер. Do main pro
 DESCRIPTION:
 LOCATION:
@@ -269,7 +269,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250623T030000Z
 DTEND;VALUE=DATE-TIME:20250623T170000Z
 DTSTAMP:20250623T004700Z
-UID:5ffd4d0dc34c3139ad7b539b34db2a1c@bitrix
+UID:3fd85261351ab31fdeeeb93c8580ded3@bitrix
 SUMMARY:Всероссийская образовательная программа форумной дирекции Росмолодёжи "Россия.Страна.Возможности"
 DESCRIPTION:
 LOCATION:
@@ -281,7 +281,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250624T030000Z
 DTEND;VALUE=DATE-TIME:20250624T170000Z
 DTSTAMP:20250623T005700Z
-UID:26091b380255aff6094394cde70655d7@bitrix
+UID:b5e4c6de072cb188e593a07e924d4d8a@bitrix
 SUMMARY:Всероссийская образовательная программа форумной дирекции Росмолодёжи "Россия.Страна.Возможности"
 DESCRIPTION:
 LOCATION:
@@ -293,7 +293,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250625T030000Z
 DTEND;VALUE=DATE-TIME:20250625T170000Z
 DTSTAMP:20250623T005900Z
-UID:735f627c5a6d98a86c90894832e8a026@bitrix
+UID:a0b49828fb16746956a6fb5e8e2205fc@bitrix
 SUMMARY:Всероссийская образовательная программа форумной дирекции Росмолодёжи "Россия.Страна.Возможности"
 DESCRIPTION:
 LOCATION:
@@ -305,7 +305,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250626T030000Z
 DTEND;VALUE=DATE-TIME:20250626T090000Z
 DTSTAMP:20250623T010000Z
-UID:7d400fd16b99269dbf1824e1f25655fe@bitrix
+UID:d0e3d364d2dd815bdf85d3c161deba88@bitrix
 SUMMARY:Всероссийская образовательная программа форумной дирекции Росмолодёжи "Россия.Страна.Возможности"
 DESCRIPTION:
 LOCATION:
@@ -317,7 +317,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250625T143000Z
 DTEND;VALUE=DATE-TIME:20250625T160000Z
 DTSTAMP:20250625T012900Z
-UID:f85cf62879835f155969867fdce187b1@bitrix
+UID:5c7189af209a7d2eb6110eeb77d52b94@bitrix
 SUMMARY:Регулярное занятие театр-студии "Сверхзадачка"
 DESCRIPTION:
 LOCATION:
@@ -329,7 +329,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250627T120000Z
 DTEND;VALUE=DATE-TIME:20250627T170000Z
 DTSTAMP:20250627T022300Z
-UID:5b9ea8845441c35a3285c549d4a51be3@bitrix
+UID:9689dfa330fd1d17cf3666943178acd3@bitrix
 SUMMARY:Метод центр/Шатаева/Зенкина
 DESCRIPTION:
 LOCATION:
@@ -341,7 +341,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250630T040000Z
 DTEND;VALUE=DATE-TIME:20250630T130000Z
 DTSTAMP:20250627T094600Z
-UID:cf84837052848d2664722efd7b14faf2@bitrix
+UID:5b408ecaa9e5d88ea0765ea4c7186cc8@bitrix
 SUMMARY:Обучающее мероприятие, направленное на знакомство и сплочение стажеров и наставников // Шуклина
 DESCRIPTION:
 LOCATION:
@@ -353,7 +353,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250702T060000Z
 DTEND;VALUE=DATE-TIME:20250702T120000Z
 DTSTAMP:20250701T040400Z
-UID:de529a71965fbb2e926b90ef004f7f90@bitrix
+UID:c6421ff3158a555a837a0e10b7760a5e@bitrix
 SUMMARY:Совещание для обсуждения предложений взаимодействия финансово-юридической службы и ГАУ ЯНАО МЦ ЯМолод
 DESCRIPTION:
 LOCATION:
@@ -365,7 +365,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251207T030000Z
 DTEND;VALUE=DATE-TIME:20251207T170000Z
 DTSTAMP:20251203T070200Z
-UID:6e9de8ab0cba5b83a8e24aa79208abc2@bitrix
+UID:d1a79d952780681ff7b9b7a038ec38f0@bitrix
 SUMMARY:Торжественное закрытие тематического года «Защитник Отечества» и «Год Героев» на Ямале // Филиппова// Лабунская
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -377,7 +377,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251208T030000Z
 DTEND;VALUE=DATE-TIME:20251208T170000Z
 DTSTAMP:20251203T070300Z
-UID:fa069e92e5bfb58cd9e9c00984269c76@bitrix
+UID:affdfbbc4ca79df12ef985185b91cfff@bitrix
 SUMMARY:Торжественное закрытие тематического года «Защитник Отечества» и «Год Героев» на Ямале // Филиппова // Лабунская
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -389,7 +389,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251209T030000Z
 DTEND;VALUE=DATE-TIME:20251209T170000Z
 DTSTAMP:20251203T070400Z
-UID:d8a791bb3a8f8ac551b1a94bea489644@bitrix
+UID:b30e47aea8b4d91ea150ce5c8d2e146e@bitrix
 SUMMARY:Торжественное закрытие тематического года «Защитник Отечества» и «Год Героев» на Ямале // Филиппова // Лабунская
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -401,7 +401,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250806T122900Z
 DTEND;VALUE=DATE-TIME:20250806T122900Z
 DTSTAMP:20250806T092900Z
-UID:69099deeeb52c988fad5f8a765761449@bitrix
+UID:d2b071a652557b2ff9081fd5b556a894@bitrix
 SUMMARY:Торжественное закрытие тематического года «Защитник Отечества» и «Год Героев» на Ямале // Шуклина
 DESCRIPTION:
 LOCATION:
@@ -413,7 +413,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250704T113000Z
 DTEND;VALUE=DATE-TIME:20250704T123000Z
 DTSTAMP:20250701T074000Z
-UID:ab7851a08d6c846235534a9a36f18d40@bitrix
+UID:213d0cfb5f68da7af902b74b8ccc8be4@bitrix
 SUMMARY:Защита на президентство Софии
 DESCRIPTION:
 LOCATION:
@@ -425,7 +425,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250922T030000Z
 DTEND;VALUE=DATE-TIME:20250922T170000Z
 DTSTAMP:20250910T055000Z
-UID:802416cb567f2fa1958ebb8d3625e20c@bitrix
+UID:5ff78b883620a99e0a5f7d1d47ccf9d4@bitrix
 SUMMARY:Форум международного клуба дружбы на Ямале // Дровникова // Шуклина
 DESCRIPTION:
 LOCATION:
@@ -437,7 +437,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250923T030000Z
 DTEND;VALUE=DATE-TIME:20250923T170000Z
 DTSTAMP:20250910T055100Z
-UID:fafcd28a32680797f083edee9c1954e8@bitrix
+UID:e484815f7b50bf6fe2475891a3b2dbad@bitrix
 SUMMARY:Форум международного клуба дружбы на Ямале // Дровникова // Шуклина
 DESCRIPTION:
 LOCATION:
@@ -449,7 +449,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250924T030000Z
 DTEND;VALUE=DATE-TIME:20250924T170000Z
 DTSTAMP:20250910T055300Z
-UID:08b587d0769427788d55b0c7f0595d26@bitrix
+UID:617669eb6d2b1edffaa7ff70bf06251c@bitrix
 SUMMARY:Форум международного клуба дружбы на Ямале // Дровникова // Шуклина
 DESCRIPTION:
 LOCATION:
@@ -461,7 +461,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250925T030000Z
 DTEND;VALUE=DATE-TIME:20250925T170000Z
 DTSTAMP:20250910T055400Z
-UID:a6f873a27f6d522b88ca4da3e68ecca5@bitrix
+UID:02e5507c4572d1593c0d9a9638a0da62@bitrix
 SUMMARY:Форум международного клуба дружбы на Ямале // Дровникова // Шуклина
 DESCRIPTION:
 LOCATION:
@@ -473,7 +473,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250926T030000Z
 DTEND;VALUE=DATE-TIME:20250926T170000Z
 DTSTAMP:20250910T055600Z
-UID:2ec14c9d5fb354a828a06f5160e3eebf@bitrix
+UID:131beb83e0e0cbfabc460000738e56f1@bitrix
 SUMMARY:Конференция регионального отделения «Движение первых» – «Поехали!» // Сулейменов // Шуклина
 DESCRIPTION:
 LOCATION:
@@ -485,7 +485,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250927T030000Z
 DTEND;VALUE=DATE-TIME:20250927T170000Z
 DTSTAMP:20250910T055900Z
-UID:08b6185020cffbac2115c852b44de6e7@bitrix
+UID:dd6fb858c673ba8cd97c675f4d886e3e@bitrix
 SUMMARY:Конференция регионального отделения «Движение первых» – «Поехали!» // Сулейменов // Шуклина
 DESCRIPTION:
 LOCATION:
@@ -497,7 +497,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250928T030000Z
 DTEND;VALUE=DATE-TIME:20250928T170000Z
 DTSTAMP:20250910T060300Z
-UID:b493bec9b1ce488df90eb99d6e7be2f5@bitrix
+UID:a362bf36784bbe881ae15fe2a4a9c15d@bitrix
 SUMMARY:Конференция регионального отделения «Движение первых» – «Поехали!» // Сулейменов // Шуклина
 DESCRIPTION:
 LOCATION:
@@ -509,7 +509,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250709T130000Z
 DTEND;VALUE=DATE-TIME:20250709T141000Z
 DTSTAMP:20250709T004200Z
-UID:e6c0191441fb32d85d3f9bf4f9cfa274@bitrix
+UID:59a55231bb788f53c915038864b094f3@bitrix
 SUMMARY:В рамках корпоративного обучения от метод.центра "м.к. по жестовому языку"/Серасхова
 DESCRIPTION:
 LOCATION:
@@ -521,7 +521,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250716T090000Z
 DTEND;VALUE=DATE-TIME:20250716T130000Z
 DTSTAMP:20250708T012900Z
-UID:e9c0f9f5427efe5245795711aa5a77e5@bitrix
+UID:71f4eefecd00e56b5e81f5d829d3ab99@bitrix
 SUMMARY:Летний лагер. Do main pro
 DESCRIPTION:
 LOCATION:
@@ -533,7 +533,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250717T090000Z
 DTEND;VALUE=DATE-TIME:20250717T130000Z
 DTSTAMP:20250708T013100Z
-UID:42afcd558b889063e6e997cbefe6aa4f@bitrix
+UID:13bbecb44bc2abdde216a2d92d03eafe@bitrix
 SUMMARY:Летний лагер. Do main pro
 DESCRIPTION:
 LOCATION:
@@ -545,7 +545,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250718T090000Z
 DTEND;VALUE=DATE-TIME:20250718T130000Z
 DTSTAMP:20250708T013100Z
-UID:b2bc9c1be517623631fd0a09167109cc@bitrix
+UID:8e1d2c7e0b528dc864c6f4db80152dff@bitrix
 SUMMARY:Летний лагер. Do main pro
 DESCRIPTION:
 LOCATION:
@@ -557,7 +557,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250719T090000Z
 DTEND;VALUE=DATE-TIME:20250719T130000Z
 DTSTAMP:20250708T013100Z
-UID:0fbe0a822924063c3d8387a3ee51d4ca@bitrix
+UID:8b3370a0b333b8220f6c57786d73a7a5@bitrix
 SUMMARY:Летний лагер. Do main pro
 DESCRIPTION:
 LOCATION:
@@ -569,7 +569,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250724T093000Z
 DTEND;VALUE=DATE-TIME:20250724T113000Z
 DTSTAMP:20250711T073500Z
-UID:d93cf0230d2a42f841324f0702a00834@bitrix
+UID:8d2cecdaab75f33a8a979ca02a8cd25f@bitrix
 SUMMARY:Образовательная программа  направленная на повышение компетенций в сфере управления молодежной сферой  для руководителей органов по делам молодежи в МО (приезд делегации из Татарстана)
 DESCRIPTION:
 LOCATION:
@@ -581,7 +581,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250725T103000Z
 DTEND;VALUE=DATE-TIME:20250725T123000Z
 DTSTAMP:20250722T062000Z
-UID:6a341d66252b48e859d3b6e247afc884@bitrix
+UID:b7999f79156269ff904222cd6c0d1558@bitrix
 SUMMARY:Образовательная программа  направленная на повышение компетенций в сфере управления молодежной сферой  для руководителей органов по делам молодежи в МО (приезд делегации из Татарстана)
 DESCRIPTION:
 LOCATION:
@@ -593,7 +593,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251011T030000Z
 DTEND;VALUE=DATE-TIME:20251011T160000Z
 DTSTAMP:20250918T051600Z
-UID:c4e27407a1dc99619610e964507ec983@bitrix
+UID:bc9c098aff223c155ce84afbff64c4fd@bitrix
 SUMMARY:Ямолод. Хит // Лаврёнов // Лабунская
 DESCRIPTION:
 LOCATION:
@@ -605,7 +605,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251012T030000Z
 DTEND;VALUE=DATE-TIME:20251012T160000Z
 DTSTAMP:20250918T055300Z
-UID:2013b4d27ffecf9db3576dea11b0dbcb@bitrix
+UID:00f9ca93d73a09b8e2628bfb586dd751@bitrix
 SUMMARY:Ямолод. Хит // Лаврёнов // Лабунская
 DESCRIPTION:
 LOCATION:
@@ -617,7 +617,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250707T130000Z
 DTEND;VALUE=DATE-TIME:20250707T153000Z
 DTSTAMP:20250902T014800Z
-UID:a03bf9e5722555f4b8516b8921a4c499@bitrix
+UID:ed7bd63f771567c3d7d7868924027e0e@bitrix
 SUMMARY:Регулярные занятия Импров. Арктик
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=MO;UNTIL=20250901;WKST=MO
@@ -630,7 +630,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250708T130000Z
 DTEND;VALUE=DATE-TIME:20250708T170000Z
 DTSTAMP:20250902T014800Z
-UID:40257e4be65790902a4018ab2c817bba@bitrix
+UID:5a15e340cb73d3501593bb03a48af539@bitrix
 SUMMARY:Регулярные занятия вокальной студии "ДНК"
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU;UNTIL=20250902;WKST=MO
@@ -643,7 +643,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250709T130000Z
 DTEND;VALUE=DATE-TIME:20250709T153000Z
 DTSTAMP:20250902T015100Z
-UID:420d68511d1ba78bd9e026ec26ccb880@bitrix
+UID:42af27db0ce28752bb26d884b212f486@bitrix
 SUMMARY:Регулярные занятия Импров. Арктик
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=WE;UNTIL=20250903;WKST=MO
@@ -656,7 +656,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250710T130000Z
 DTEND;VALUE=DATE-TIME:20250710T170000Z
 DTSTAMP:20250902T015100Z
-UID:e9d2c713bd0b48f95053869c836ffe2e@bitrix
+UID:b46926d69607ed65f8efb39fa609e840@bitrix
 SUMMARY:Регулярные занятия вокальной студии "ДНК"
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TH;UNTIL=20250904;WKST=MO
@@ -669,7 +669,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250712T110000Z
 DTEND;VALUE=DATE-TIME:20250712T140000Z
 DTSTAMP:20250902T015200Z
-UID:b9a98b463e377ca7b85a6c541ebcfece@bitrix
+UID:1b019230edd14a5ad3694ae623d82af5@bitrix
 SUMMARY:Регулярные занятия Импров. Арктик
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SA;UNTIL=20250906;WKST=MO
@@ -682,7 +682,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250713T070000Z
 DTEND;VALUE=DATE-TIME:20250713T130000Z
 DTSTAMP:20250902T015200Z
-UID:a1cbd8cec404ccf06cf8fdba68f81da0@bitrix
+UID:ad47d4a5a7938d476f7e0219be2b6356@bitrix
 SUMMARY:Регулярные занятия вокальной студии "ДНК"
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SU;UNTIL=20250907;WKST=MO
@@ -695,7 +695,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250812T052800Z
 DTEND;VALUE=DATE-TIME:20250812T052800Z
 DTSTAMP:20250812T022800Z
-UID:b7c923ae003cddd7b1d7b1f4a5313b48@bitrix
+UID:022ff5a6625bdbb1b796422bfd8acd5d@bitrix
 SUMMARY:Ямарка
 DESCRIPTION:
 LOCATION:
@@ -707,7 +707,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251028T030000Z
 DTEND;VALUE=DATE-TIME:20251028T170000Z
 DTSTAMP:20251024T130900Z
-UID:cb8a43c8ea7459ef2d66449cee7ca569@bitrix
+UID:e394504984c3ea292911c0232a991862@bitrix
 SUMMARY:Кинофестиваль // Лаврёнов // Мальцева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -719,7 +719,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251029T030000Z
 DTEND;VALUE=DATE-TIME:20251029T170000Z
 DTSTAMP:20251024T131000Z
-UID:22809496ae1716c00890f0d24989b1c6@bitrix
+UID:0de347d66fb3655a4a56613f5b00dd45@bitrix
 SUMMARY:Кинофестиваль ‎ // Лаврёнов // Мальцева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -731,7 +731,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251030T030000Z
 DTEND;VALUE=DATE-TIME:20251030T170000Z
 DTSTAMP:20251024T131100Z
-UID:d2711229858e0af0c9d384a1b740f196@bitrix
+UID:0bbab23694f6bcc9eca9b726e1cf5228@bitrix
 SUMMARY:Кинофестиваль // Лаврёнов // Мальцева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -743,7 +743,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251006T070000Z
 DTEND;VALUE=DATE-TIME:20251006T130000Z
 DTSTAMP:20250918T050900Z
-UID:8d1b6188e43a64b0a94d1b1ff78d0f14@bitrix
+UID:0e88f9382175d010ecf6636617dc244a@bitrix
 SUMMARY:Образовательный выезд в  г. Салехард // Караваева // Мальцева
 DESCRIPTION:1. Наименование мероприятия:\nОбразовательный выезд в \nг. Салехард \n\n2. Описание мероприятия:\nВсероссийский образовательный выезд для обмена практиками среди специалистов по работе с молодёжью и студентов, обучающихся по специальности &quot;Организация работы с молодёжью&quot; \n\n3. Информация о площадке и времени:\nПлощадка 1 (Атриум): \n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\nПлощадка 2 (Боулинг):\n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\nПлощадка 3 (Театр):\n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\nПлощадка 4 (Медиастудия 1 этаж)\n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\nПлощадка 5 (Медиастудия 2 этаж)\n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\n4. Организационные детали\nПриглашенные гости: нет\n/но позже могут появится/ \n\nФормат мероприятия:  образовательная программа \n\nКол-во человек: 60 \n\n5. Дополнительные комментарии: нет\n\n6. Ответственные лица\nФИО ответственного: Караваева Дарья Валерьевна \nКонтакт ответственного: [URL=tel:89131111700]89131111700[/URL]\nНаименование учреждения, ответственного за мероприятие: ГАУ ЯНАО «МЦ «Ямолод»
 LOCATION:
@@ -755,7 +755,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251007T070000Z
 DTEND;VALUE=DATE-TIME:20251007T130000Z
 DTSTAMP:20250918T051100Z
-UID:e30f27ec353828368ab7a19c8af325c8@bitrix
+UID:e705cac9c666ade761d27d7dcfcea992@bitrix
 SUMMARY:Образовательный выезд в  г. Салехард // Караваева // Мальцева
 DESCRIPTION:1. Наименование мероприятия:\nОбразовательный выезд в \nг. Салехард \n\n2. Описание мероприятия:\nВсероссийский образовательный выезд для обмена практиками среди специалистов по работе с молодёжью и студентов, обучающихся по специальности &quot;Организация работы с молодёжью&quot; \n\n3. Информация о площадке и времени:\nПлощадка 1 (Атриум): \n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\nПлощадка 2 (Боулинг):\n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\nПлощадка 3 (Театр):\n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\nПлощадка 4 (Медиастудия 1 этаж)\n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\nПлощадка 5 (Медиастудия 2 этаж)\n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\n4. Организационные детали\nПриглашенные гости: нет\n/но позже могут появится/ \n\nФормат мероприятия:  образовательная программа \n\nКол-во человек: 60 \n\n5. Дополнительные комментарии: нет\n\n6. Ответственные лица\nФИО ответственного: Караваева Дарья Валерьевна \nКонтакт ответственного: [URL=tel:89131111700]89131111700[/URL]\nНаименование учреждения, ответственного за мероприятие: ГАУ ЯНАО «МЦ «Ямолод»
 LOCATION:
@@ -767,7 +767,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251008T070000Z
 DTEND;VALUE=DATE-TIME:20251008T150000Z
 DTSTAMP:20250918T051400Z
-UID:fb80f12e5e17268d4be4dbc9233701c3@bitrix
+UID:b169452a3d0c380f50224ec92da5d75d@bitrix
 SUMMARY:Образовательный выезд в  г. Салехард // Караваева // Мальцева
 DESCRIPTION:1. Наименование мероприятия:\nОбразовательный выезд в \nг. Салехард \n\n2. Описание мероприятия:\nВсероссийский образовательный выезд для обмена практиками среди специалистов по работе с молодёжью и студентов, обучающихся по специальности &quot;Организация работы с молодёжью&quot; \n\n3. Информация о площадке и времени:\nПлощадка 1 (Атриум): \n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\nПлощадка 2 (Боулинг):\n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\nПлощадка 3 (Театр):\n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\nПлощадка 4 (Медиастудия 1 этаж)\n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\nПлощадка 5 (Медиастудия 2 этаж)\n• Дата и время начала: 06.10, 12:00 \n• Дата и время окончания: 08.10, 20:00 \n\n4. Организационные детали\nПриглашенные гости: нет\n/но позже могут появится/ \n\nФормат мероприятия:  образовательная программа \n\nКол-во человек: 60 \n\n5. Дополнительные комментарии: нет\n\n6. Ответственные лица\nФИО ответственного: Караваева Дарья Валерьевна \nКонтакт ответственного: [URL=tel:89131111700]89131111700[/URL]\nНаименование учреждения, ответственного за мероприятие: ГАУ ЯНАО «МЦ «Ямолод»
 LOCATION:
@@ -779,7 +779,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251106T070000Z
 DTEND;VALUE=DATE-TIME:20251106T150000Z
 DTSTAMP:20251028T024000Z
-UID:2fd9387faad1245862106fe04cb388e6@bitrix
+UID:f0c72d3b07630f3ccc8e883511f3f58d@bitrix
 SUMMARY:Ямолод.Академия // Караваева // Картель
 DESCRIPTION:
 LOCATION:
@@ -791,7 +791,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251107T070000Z
 DTEND;VALUE=DATE-TIME:20251107T150000Z
 DTSTAMP:20251028T024100Z
-UID:309545ce76e322cc860b81d869d03f25@bitrix
+UID:ac7ae28ce68922de68e0ba8d1f672c41@bitrix
 SUMMARY:Ямолод.Академия // Караваева // Картель
 DESCRIPTION:
 LOCATION:
@@ -803,7 +803,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251108T070000Z
 DTEND;VALUE=DATE-TIME:20251108T150000Z
 DTSTAMP:20251028T024200Z
-UID:2a3200d9c06ba7525d532269c23dc51c@bitrix
+UID:2ba11d08453ec1a07b5b55971457fa0e@bitrix
 SUMMARY:Ямолод.Академия // Караваева // Картель
 DESCRIPTION:
 LOCATION:
@@ -815,7 +815,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250726T060000Z
 DTEND;VALUE=DATE-TIME:20250726T080000Z
 DTSTAMP:20250711T073900Z
-UID:e4f23607fb28ee13c4a9fa4e9f69b973@bitrix
+UID:8ae86a6ed1fc2a2bd9e209679fd97629@bitrix
 SUMMARY:Образовательная программа  направленная на повышение компетенций в сфере управления молодежной сферой  для руководителей органов по делам молодежи в МО
 DESCRIPTION:
 LOCATION:
@@ -827,7 +827,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250807T120000Z
 DTEND;VALUE=DATE-TIME:20250807T150000Z
 DTSTAMP:20250715T104400Z
-UID:48a4b5843e316f86546df6af71f73964@bitrix
+UID:64b1bb21370acc3c14f959b9e2daa298@bitrix
 SUMMARY:Лекция для самозанятых
 DESCRIPTION:
 LOCATION:
@@ -839,7 +839,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250729T200000Z
 DTEND;VALUE=DATE-TIME:20250729T210000Z
 DTSTAMP:20250806T032200Z
-UID:b232b14d0a856e36768dc8e9741d3676@bitrix
+UID:6d05a64b45070c88447481e82d586aeb@bitrix
 SUMMARY:Регулярные занятия Domain pro (пока ремонт)
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=WE;UNTIL=20250814;WKST=MO
@@ -852,7 +852,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250726T090000Z
 DTEND;VALUE=DATE-TIME:20250726T130000Z
 DTSTAMP:20250722T013900Z
-UID:2cc7f2318d68b2147fa4f62a986d71fb@bitrix
+UID:1806fe200375e925626e3774eed4ed39@bitrix
 SUMMARY:Летний лагер. Do main pro
 DESCRIPTION:
 LOCATION:
@@ -864,7 +864,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250809T110000Z
 DTEND;VALUE=DATE-TIME:20250809T123000Z
 DTSTAMP:20250728T044200Z
-UID:2240490999cb21c104c16f14f4bb03bb@bitrix
+UID:27f9129075baa1301a852e18592a1a14@bitrix
 SUMMARY:М.к. "Мода и дизайн" И. Канашова
 DESCRIPTION:
 LOCATION:
@@ -876,7 +876,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251124T030000Z
 DTEND;VALUE=DATE-TIME:20251124T170000Z
 DTSTAMP:20251120T022400Z
-UID:688cc0334e50986ea7b5cd182b7d055f@bitrix
+UID:678fd24fb1451cc4cb406ad1b5bc5403@bitrix
 SUMMARY:Ямолод.Конф (регионы) // Шатаева // Шуклина
 DESCRIPTION:1. Наименование мероприятия:\nЯмолод.Конф (регионы)\n\n 2. Описание мероприятия:\nМероприятие представляет собой практико-ориентированную межрегиональную конференцию, направленную на развитие профессиональных компетенций специалистов, работающих в сфере МП.\n\n 3. Информация о площадке и времени: \n\nПлощадка 1 (Атриум): \n• Дата и время начала: 24.11, 12:00 \n• Дата и время окончания: 26.11, 21:00 \n\nПлощадка 2 (Боулинг):\n• Дата и время начала: 24.11, 10:00 \n• Дата и время окончания: 26.11, 21:00 \n\nПлощадка 3 (Театр):\n• Дата и время начала: 24.11, 12:00 \n• Дата и время окончания: 26.11, 21:00 \n\nПлощадка 4 (Медиа студия 1 этаж)\n• Дата и время начала: 24.11, 12:00 \n• Дата и время окончания: 26.11, 20:00 \n\nПлощадка 5 (Медиа студия 2 этаж)\n• Дата и время начала: 24.11, 12:00 \n• Дата и время окончания: 26.11, 20:00 \n\n4. Организационные детали\n\nПриглашенные гости:  Хайруллин Н.Р. \nВозможно участие Лескина Ю.Ю.\n\nФормат мероприятия:  Программа включает выступления экспертов, презентацию успешных кейсов, интерактивные форматы, а также сессии профессионального обмена опытом.\n\n Кол-во человек: 180\n\n5. Дополнительные комментарии: нет\n\n6. Ответственные лица\nФИО ответственного: Караваева Дарья Валерьевна \nКонтакт ответственного: [URL=tel:89131111700]89131111700[/URL]\nНаименование учреждения, ответственного за мероприятие: ГАУ ЯНАО «МЦ «Ямолод»
 RRULE:FREQ=DAILY;INTERVAL=1;UNTIL=20251128;WKST=MO
@@ -889,7 +889,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250829T140000Z
 DTEND;VALUE=DATE-TIME:20250829T153000Z
 DTSTAMP:20250819T094500Z
-UID:04955e106223870376110a825f4af4fb@bitrix
+UID:e5e928008fe50e43d3d3bd6e6318f2da@bitrix
 SUMMARY:Бардовский концерт
 DESCRIPTION:
 LOCATION:
@@ -901,7 +901,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250906T110000Z
 DTEND;VALUE=DATE-TIME:20250906T130000Z
 DTSTAMP:20250902T021400Z
-UID:e1d772d2714198b6f2c47bc6f08a681d@bitrix
+UID:3f43cd79fa0fa14a4b4c6c7da5a05bfb@bitrix
 SUMMARY:МЕРОПРИЯТИЕ м.к. Канашова "Мода. Стиль. Дизайн"
 DESCRIPTION:
 LOCATION:
@@ -913,7 +913,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250905T110000Z
 DTEND;VALUE=DATE-TIME:20250905T140000Z
 DTSTAMP:20250908T061200Z
-UID:bce1aaba7fe3e064ff699e0073f56901@bitrix
+UID:a9d24eb962f80c05722baf31add864d9@bitrix
 SUMMARY:Импров. Арктик
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=FR;UNTIL=20250912;WKST=MO
@@ -926,7 +926,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250901T130000Z
 DTEND;VALUE=DATE-TIME:20250901T150000Z
 DTSTAMP:20250903T073200Z
-UID:33331ab4cfab75be4d064d32b5b4a837@bitrix
+UID:1bceb43b91236e44c0b8fe03bf246b63@bitrix
 SUMMARY:Импров. Арктик
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=MO;UNTIL=20251227;WKST=MO
@@ -939,7 +939,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250914T080000Z
 DTEND;VALUE=DATE-TIME:20250914T120000Z
 DTSTAMP:20250903T093300Z
-UID:76e337543bda2edd6a15031e9574650f@bitrix
+UID:500b0d10c82016d078250e0b34c02bdd@bitrix
 SUMMARY:Интенсив Импров. Арктик
 DESCRIPTION:
 LOCATION:
@@ -951,7 +951,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251031T150000Z
 DTEND;VALUE=DATE-TIME:20251031T190000Z
 DTSTAMP:20251015T065300Z
-UID:64f8b698b8a3a09f2cd383d5a5944325@bitrix
+UID:c8ab5ba061aa18f4b454acedd8f7dc00@bitrix
 SUMMARY:Мероприятие резидента с приглашённым экспертом. Тишкина
 DESCRIPTION:
 LOCATION:
@@ -963,7 +963,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251114T140000Z
 DTEND;VALUE=DATE-TIME:20251114T153000Z
 DTSTAMP:20250904T012900Z
-UID:0345d7263317f8450d18c1db539c1ee0@bitrix
+UID:df275328fc37974fa96296a06a45ae4d@bitrix
 SUMMARY:Сверхзадачка (ср. состав)
 DESCRIPTION:
 LOCATION:
@@ -975,7 +975,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250907T110000Z
 DTEND;VALUE=DATE-TIME:20250907T140000Z
 DTSTAMP:20250906T055200Z
-UID:765ecf2b5799afefe3fbf2cfc355d5ba@bitrix
+UID:fde0ab39a92d47a712c37a76d6f72de5@bitrix
 SUMMARY:Импров. Арктик
 DESCRIPTION:
 LOCATION:
@@ -987,7 +987,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250912T110000Z
 DTEND;VALUE=DATE-TIME:20250912T140000Z
 DTSTAMP:20251203T104400Z
-UID:9f19c816a5daf686aa6ca1b7c81414e2@bitrix
+UID:f0f90c27e3194c6da1df1c668dc4d072@bitrix
 SUMMARY:Импров. Арктик
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SA;UNTIL=20251227;WKST=MO
@@ -1000,7 +1000,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250913T070000Z
 DTEND;VALUE=DATE-TIME:20250913T160000Z
 DTSTAMP:20250909T022300Z
-UID:95bf0b9a941ec4b618db364d7edfe032@bitrix
+UID:626482c87e278fd1cdec35b5a05e54fe@bitrix
 SUMMARY:Торжественный ужин с участием приглашенных ветеранов, посвященный 430- летию со дня образования города Салехарда \\ Мальцева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -1012,7 +1012,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250913T060000Z
 DTEND;VALUE=DATE-TIME:20250913T090000Z
 DTSTAMP:20251127T085300Z
-UID:f57a99ddff52e9c95fdb35e17d3fe7c9@bitrix
+UID:e8071fa8b885467571120151b294de54@bitrix
 SUMMARY:ДНК
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SA;UNTIL=20251129;WKST=MO
@@ -1025,7 +1025,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250912T090000Z
 DTEND;VALUE=DATE-TIME:20250912T170000Z
 DTSTAMP:20250909T022700Z
-UID:3f4c3e8acfd6d74cb8dbaddd90e86494@bitrix
+UID:164bb6819cd457dfd0064df448a61796@bitrix
 SUMMARY:Застройка. Торжественный ужин с участием приглашенных ветеранов, посвященный 430- летию со дня образования города Салехарда \\ Мальцева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -1037,7 +1037,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251005T023000Z
 DTEND;VALUE=DATE-TIME:20251005T170000Z
 DTSTAMP:20250918T050200Z
-UID:2f90245b4e697e3bc1e08a54eb865605@bitrix
+UID:a427767ad18f05c761a3ba4b320f6351@bitrix
 SUMMARY:Ямарка // Лаврёнов // Лабунская
 DESCRIPTION:1. Наименование мероприятия:\n Ярмарка «Ямарка» в арт-резиденции «Полярис» в рамках программы развития молодёжного предпринимательства\n\n2. Описание мероприятия:\nЦелью ярмарки является создание площадки для продвижения и продажи местных товаров авторского исполнения, стимулируя развитие креативных индустрий, укрепление региональной экономики, а также расширение сообщества предпринимателей и поиск новых партнёров.\nФормат мероприятия: ярмарка местных товаров авторского исполнения с параллельной программой мастер-классов и арт-перфомансов от резидентов сети АР, концертная программа и модный показ в завершение дня.\n\n3. Информация о площадке и времени:\n04 октября\nПлощадка 1 (Театр):\n • Образовательная программа.  09:00 - Застройка. Проведение: 12:00 - 19:00\n • 04 октября 19:00\n\nПлощадка 2 (Атриум):\n • Застройка 12:00\n • 04 октября 19:00\n\n05 октября\nПлощадка 1 (Театр)\n • 09:00 - Застройка; 12:30 - Проведение.\n • 05 октября в 18:00\n\nПлощадка 2 (Медиа)\n • 09:00 - Застройка; 12:30 - Проведение.\n • 05 октября в 18:00\n\nПлощадка 3 (Боулинг)\n • 09:00 - Застройка площадки; 12:30 - Проведение;\n • 05 октября в 18:00\n\nПлощадка 4 (Атриум)\n• 09:00 - Застройка площадки (предприниматели); 12:00 - Проведение;\n• 05 октября в 19:30
 LOCATION:
@@ -1049,7 +1049,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251019T090000Z
 DTEND;VALUE=DATE-TIME:20251019T150000Z
 DTSTAMP:20250909T080300Z
-UID:28f4b3859a1bd4c0118928b0968bffa7@bitrix
+UID:94fb3633aecf6660f6a6150b6a002096@bitrix
 SUMMARY:Показ чтецкого клуба резидент А. Зайкина
 DESCRIPTION:
 LOCATION:
@@ -1061,7 +1061,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250930T040000Z
 DTEND;VALUE=DATE-TIME:20250930T133000Z
 DTSTAMP:20250918T045700Z
-UID:160bb42183711268f791f5a9c813f5f8@bitrix
+UID:fd170bfc78a57e40a5d486115906892e@bitrix
 SUMMARY:Ямолод стажировка // Голенок // Лабунская
 DESCRIPTION:1. Наименование мероприятия: &quot;Обучающее мероприятие, направленное на знакомство и сплочение стажеров и наставников&quot;\n2. Описание мероприятия:\nЦель: Выстраивание эффективного взаимодействия наставников и стажеров\n \n3. Информация о площадке и времени:\n \nПлощадка 1: Театральная студия\n • 30.09.2025 года с 9.00 до 13.00:\n \nПлощадка 2 : Медиа-студиа\n •  30.09.2025 года с 9.00 до 18.00:\n \nПлощадка 3 : Атриум\n •  01.10.2025 года с 9.00 до 13.00:\n \n4. Организационные детали\n \nПриглашенные гости:\n(Гурарий Е.М., заместитель Губернатора ЯНАО)\n \nФормат мероприятия:\nЛекция и Нетворкинг\n \nКол-во человек: до 40 человек \n \n5. Дополнительные комментарии:\nвозможность трансляции презентаций, необходимы флипчарты (8 шт.), столы, стулья и кулеры с водой\n \n6. Ответственные лица\n \nФИО ответственного:\nТарковский Дмитрий Вячеславович\nКонтакт ответственного: [URL=tel:89519837973]89519837973[/URL];\nЕвстафьев Адриан Андреевич\nКонтакт ответственного: [URL=tel:89994579210]89994579210[/URL];\n \nНаименование учреждения, ответственного за мероприятие: аппарат Губернатора ЯНАО.
 LOCATION:
@@ -1073,7 +1073,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250914T091100Z
 DTEND;VALUE=DATE-TIME:20250914T091100Z
 DTSTAMP:20250914T061100Z
-UID:24c990a002746f40f41121dfe3efb32a@bitrix
+UID:6dec0d16ca667d6624bc86c1e6a0bb16@bitrix
 SUMMARY:Импров. Арктик
 DESCRIPTION:
 LOCATION:
@@ -1085,7 +1085,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250915T150000Z
 DTEND;VALUE=DATE-TIME:20250915T163000Z
 DTSTAMP:20250915T013500Z
-UID:d223b9900e9798a1b2f6033e0eaec181@bitrix
+UID:cbe10ad28f3670e62646a2be1684afe8@bitrix
 SUMMARY:Сверхзадачка (ср. состав)
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=MO;UNTIL=20251227;WKST=MO
@@ -1098,7 +1098,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250916T050000Z
 DTEND;VALUE=DATE-TIME:20250916T060000Z
 DTSTAMP:20250915T020500Z
-UID:d7ab3df4b5f7c3b263d1fd8893ed9e1a@bitrix
+UID:c4a68876ecf82253846a4179e9da85d6@bitrix
 SUMMARY:Встреча по Морошке
 DESCRIPTION:
 LOCATION:
@@ -1110,7 +1110,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250920T073000Z
 DTEND;VALUE=DATE-TIME:20250920T120000Z
 DTSTAMP:20250916T071000Z
-UID:783eff8213426332eb6141a61880db92@bitrix
+UID:eb909f74dca9b6091e997db17e1cec93@bitrix
 SUMMARY:МКД (гардероб)
 DESCRIPTION:
 LOCATION:
@@ -1122,7 +1122,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251025T110000Z
 DTEND;VALUE=DATE-TIME:20251025T170000Z
 DTSTAMP:20250918T085900Z
-UID:7eba9c3b323520597eb70818c10f9eee@bitrix
+UID:42ae15b151daeeca36879fde287d61e4@bitrix
 SUMMARY:Выставка Анны Гулящих
 DESCRIPTION:
 LOCATION:
@@ -1134,7 +1134,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251130T040000Z
 DTEND;VALUE=DATE-TIME:20251130T153000Z
 DTSTAMP:20251128T061000Z
-UID:09ae49132158fcda996256934c7fd1cd@bitrix
+UID:1edc251f4c46b382ec71508f30996ae1@bitrix
 SUMMARY:«Образовательный модуль высшей школы управления в сфере культуры» // Сотникова // Лабунская
 DESCRIPTION:
 LOCATION:
@@ -1146,7 +1146,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251201T033000Z
 DTEND;VALUE=DATE-TIME:20251201T150000Z
 DTSTAMP:20251128T061400Z
-UID:d3e9a0b4b055a2977f57dd7a5f03235a@bitrix
+UID:1021a351727c1fe6358dced93bdbb235@bitrix
 SUMMARY:«Образовательный модуль высшей школы управления в сфере культуры» // Сотникова // Лабунская
 DESCRIPTION:
 LOCATION:
@@ -1158,7 +1158,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251202T033000Z
 DTEND;VALUE=DATE-TIME:20251202T090000Z
 DTSTAMP:20251201T035100Z
-UID:56814b02894aff82c353009dd3c0b57c@bitrix
+UID:3f4e5fe97d10073a30ad512634c55585@bitrix
 SUMMARY:«Образовательный модуль высшей школы управления в сфере культуры» // Сотникова // Лабунская
 DESCRIPTION:
 LOCATION:
@@ -1170,7 +1170,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20250919T050000Z
 DTEND;VALUE=DATE-TIME:20250919T090000Z
 DTSTAMP:20250919T005600Z
-UID:a95586d7c35cde22d23a3d759b369eea@bitrix
+UID:e695bf5cf5c5130c46ced694e87e4b33@bitrix
 SUMMARY:Съёмка. Луцик
 DESCRIPTION:
 LOCATION:
@@ -1182,7 +1182,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251122T120000Z
 DTEND;VALUE=DATE-TIME:20251122T170000Z
 DTSTAMP:20250924T135700Z
-UID:7d56bb2f4f215bddd2270a8b253c6694@bitrix
+UID:7931532c503d4a738b05b70614c32724@bitrix
 SUMMARY:Выставка картин Алексея Пономарёва
 DESCRIPTION:
 LOCATION:
@@ -1194,7 +1194,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251101T110000Z
 DTEND;VALUE=DATE-TIME:20251101T160000Z
 DTSTAMP:20250929T081100Z
-UID:8d11a2c837f6c1254db06704c4dfc7b5@bitrix
+UID:59888706eac13311827e3010428cbf5d@bitrix
 SUMMARY:Импров. Арктик работа с экспертом
 DESCRIPTION:
 LOCATION:
@@ -1206,7 +1206,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251102T080000Z
 DTEND;VALUE=DATE-TIME:20251102T160000Z
 DTSTAMP:20250929T100700Z
-UID:fa7a5e1fa79257d35e520a7bdae7bfd0@bitrix
+UID:1133c96a7cf6b096947a72c0f758bac2@bitrix
 SUMMARY:Импров.Арктик работа с экспертом
 DESCRIPTION:
 LOCATION:
@@ -1218,7 +1218,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251001T110000Z
 DTEND;VALUE=DATE-TIME:20251001T140000Z
 DTSTAMP:20250929T081600Z
-UID:27d340c9344bb33c1fdd953b6e4c2394@bitrix
+UID:9bae02bee640347e263f3f479b89d59e@bitrix
 SUMMARY:"Школа ЯМ \\ Графический дизайн"
 DESCRIPTION:
 LOCATION:
@@ -1230,7 +1230,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251015T040000Z
 DTEND;VALUE=DATE-TIME:20251015T070000Z
 DTSTAMP:20251008T031500Z
-UID:bbce68db9092eb8d789ba060ec479493@bitrix
+UID:8716fee194e486478cce272a90174f9c@bitrix
 SUMMARY:Школа Ямолод // Геймдизайн
 DESCRIPTION:
 LOCATION:
@@ -1242,7 +1242,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251015T100000Z
 DTEND;VALUE=DATE-TIME:20251015T130000Z
 DTSTAMP:20251008T031600Z
-UID:6165d57c8128a590fee232c6b2ba2f84@bitrix
+UID:b09944a07db1e9efb8e499d2b0ae4e97@bitrix
 SUMMARY:Школа Ямолод // Геймдизайн
 DESCRIPTION:
 LOCATION:
@@ -1254,7 +1254,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251018T080000Z
 DTEND;VALUE=DATE-TIME:20251018T110000Z
 DTSTAMP:20251008T031900Z
-UID:9713c60b525633886529409e1e6e03f3@bitrix
+UID:b46b8ddad689f4b0a93d55223eb51560@bitrix
 SUMMARY:Школа ЯМ \\ Графический дизайн
 DESCRIPTION:
 LOCATION:
@@ -1266,7 +1266,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251017T153000Z
 DTEND;VALUE=DATE-TIME:20251017T170000Z
 DTSTAMP:20251008T074200Z
-UID:bffb1014675fd012a2cf12183d5bce55@bitrix
+UID:63b63ada19bd0ff853a74f9f54687df1@bitrix
 SUMMARY:Репетиция по Клуба чтецов
 DESCRIPTION:
 LOCATION:
@@ -1278,7 +1278,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251015T153000Z
 DTEND;VALUE=DATE-TIME:20251015T173000Z
 DTSTAMP:20251008T083500Z
-UID:da1b9c2205a5da689bad85911b7abc1a@bitrix
+UID:da13535b9d3cc734cf228a008310308d@bitrix
 SUMMARY:Репетиция Чтекого клуба
 DESCRIPTION:
 LOCATION:
@@ -1290,7 +1290,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251010T100000Z
 DTEND;VALUE=DATE-TIME:20251010T180000Z
 DTSTAMP:20251009T024900Z
-UID:5ea1c3752070534e0b93bb9c5ce2b3dd@bitrix
+UID:90e198ab399be6d03fbd669a47155def@bitrix
 SUMMARY:Самит по протоколу 25
 DESCRIPTION:
 LOCATION:
@@ -1302,7 +1302,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251022T100000Z
 DTEND;VALUE=DATE-TIME:20251022T130000Z
 DTSTAMP:20251015T040900Z
-UID:2b0b37088551f0d046725f45a38ebf7b@bitrix
+UID:d1a6852c8188bf9244f0c07970c2a511@bitrix
 SUMMARY:Школа ЯМ \\ Геймдизайн
 DESCRIPTION:
 LOCATION:
@@ -1314,7 +1314,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251119T140000Z
 DTEND;VALUE=DATE-TIME:20251119T170000Z
 DTSTAMP:20251119T063000Z
-UID:0b46fb628a97e70d27b1e623c76d3577@bitrix
+UID:780fd0f8437fb6fac26a7ad50e9a7479@bitrix
 SUMMARY:Мероприятие резидента с приглашённым экспертом. Тишкина
 DESCRIPTION:
 LOCATION:
@@ -1326,7 +1326,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251102T030000Z
 DTEND;VALUE=DATE-TIME:20251102T080000Z
 DTSTAMP:20251024T131400Z
-UID:cb057452afb89e69b51570f6477fc134@bitrix
+UID:5e51e8a7c224ce3cbff6193e08919d35@bitrix
 SUMMARY:Серия образовательных м.к. 2 модуль. Школа тренеров//Караваева//Шуклина
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -1338,7 +1338,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251103T030000Z
 DTEND;VALUE=DATE-TIME:20251103T133000Z
 DTSTAMP:20251024T131400Z
-UID:4eb630040b285934ff3796d3c665482f@bitrix
+UID:48bc7619b043ba6ad3b33fe87461429e@bitrix
 SUMMARY:Серия образовательных м.к. 2 модуль. Школа тренеров//Караваева//Шуклина
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -1350,7 +1350,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251104T030000Z
 DTEND;VALUE=DATE-TIME:20251104T130000Z
 DTSTAMP:20251024T131400Z
-UID:8fd8108c0029daf1b6781e893c4eda91@bitrix
+UID:1360d29f26507ae51fa2d7bc9968d208@bitrix
 SUMMARY:Серия образовательных м.к. 2 модуль. Школа тренеров//Караваева//Шуклина
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -1362,7 +1362,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251026T120000Z
 DTEND;VALUE=DATE-TIME:20251026T153000Z
 DTSTAMP:20251021T071200Z
-UID:ee31713570d93616ba73d98240d00bda@bitrix
+UID:fca86ac1b30998bab5f603377017871c@bitrix
 SUMMARY:Медиа-смена
 DESCRIPTION:
 LOCATION:
@@ -1374,7 +1374,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251105T100000Z
 DTEND;VALUE=DATE-TIME:20251105T130000Z
 DTSTAMP:20251028T015000Z
-UID:e467ac9023e582f3e3f4462418643497@bitrix
+UID:b44ea7d71ecf980743a1b80cfd53f539@bitrix
 SUMMARY:Школа ЯМ \\ Геймдизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -1386,7 +1386,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251027T070000Z
 DTEND;VALUE=DATE-TIME:20251027T160000Z
 DTSTAMP:20251024T061700Z
-UID:c711c55bde108e4b1124e2755abbf18a@bitrix
+UID:8bee9eec6a86677156bf10cc3f6b20f0@bitrix
 SUMMARY:Кинофестиваль Лаврёнов // Картель
 DESCRIPTION:
 LOCATION:
@@ -1398,7 +1398,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251031T140000Z
 DTEND;VALUE=DATE-TIME:20251031T170000Z
 DTSTAMP:20251024T114800Z
-UID:745b55103baba2d90b75673d548a2e95@bitrix
+UID:4888c300d7786c4ba30f6daf1206c373@bitrix
 SUMMARY:Сверхзадачка (ср. состав)
 DESCRIPTION:
 LOCATION:
@@ -1410,7 +1410,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251115T080000Z
 DTEND;VALUE=DATE-TIME:20251115T110000Z
 DTSTAMP:20251028T015400Z
-UID:a464a7b4658d43704bb77545a3bbdc0f@bitrix
+UID:d62e1e58b1bc76882d788c74bf5df2f7@bitrix
 SUMMARY:Школа ЯМ \\ Графический дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -1422,7 +1422,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251119T100000Z
 DTEND;VALUE=DATE-TIME:20251119T130000Z
 DTSTAMP:20251028T021200Z
-UID:3c4ec6fbc4fc3764d74a18c83c05dde0@bitrix
+UID:90257d968915634cce690935b4675cb0@bitrix
 SUMMARY:Школа ЯМ \\ Геймдизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -1434,7 +1434,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251122T080000Z
 DTEND;VALUE=DATE-TIME:20251122T110000Z
 DTSTAMP:20251028T021400Z
-UID:ffbc51ee2f4f83afd9926c32f43738ba@bitrix
+UID:692cf544bd5da309654558cf024babd8@bitrix
 SUMMARY:Школа ЯМ \\ Графический дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -1446,7 +1446,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251216T033000Z
 DTEND;VALUE=DATE-TIME:20251216T090000Z
 DTSTAMP:20251211T071100Z
-UID:7c44424b201e329443e81a52fb8680bb@bitrix
+UID:1088683912774dfb8eedeb68f3b3351b@bitrix
 SUMMARY:Застройка площадки на Ночь в Школе Ямолод
 DESCRIPTION:
 LOCATION:
@@ -1458,7 +1458,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251216T050000Z
 DTEND;VALUE=DATE-TIME:20251216T150000Z
 DTSTAMP:20251211T071300Z
-UID:2906e629c5c389348be96c28ab83f5c5@bitrix
+UID:daf3567455da7c5c78c4ae590f6d2570@bitrix
 SUMMARY:Ночь в Школе Ямолод
 DESCRIPTION:
 LOCATION:
@@ -1470,7 +1470,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251116T110000Z
 DTEND;VALUE=DATE-TIME:20251116T130000Z
 DTSTAMP:20251101T071400Z
-UID:4065a7d79f92d5173895fc17c68934a4@bitrix
+UID:6fdf0dafe8555489e1cd29488304c14d@bitrix
 SUMMARY:М.к. Канашова
 DESCRIPTION:
 LOCATION:
@@ -1482,7 +1482,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251111T133000Z
 DTEND;VALUE=DATE-TIME:20251111T143000Z
 DTSTAMP:20251111T010400Z
-UID:c12b1c874f308d600b0d5c46bcd5ca3f@bitrix
+UID:3ecb314baf2e79caef602483669ef39d@bitrix
 SUMMARY:Бюро переводчиков
 DESCRIPTION:
 LOCATION:
@@ -1494,7 +1494,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251111T130000Z
 DTEND;VALUE=DATE-TIME:20251111T170000Z
 DTSTAMP:20251201T065000Z
-UID:756f5dde235f201a98c502345a3670ea@bitrix
+UID:38f77638c15cb03f19a5680c24dd618d@bitrix
 SUMMARY:ДНК
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU;UNTIL=20251202;WKST=MO
@@ -1507,7 +1507,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251116T063000Z
 DTEND;VALUE=DATE-TIME:20251116T090000Z
 DTSTAMP:20251113T033700Z
-UID:40ae631a1372cfdd7171c1f6e8fd13a0@bitrix
+UID:6ab1d88e0031461e5752b7eabe687b72@bitrix
 SUMMARY:Съёмка январского МК. Канашёва
 DESCRIPTION:
 LOCATION:
@@ -1519,7 +1519,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251109T070000Z
 DTEND;VALUE=DATE-TIME:20251109T130000Z
 DTSTAMP:20251105T071700Z
-UID:ca674bb569c97d2989932af8332662a6@bitrix
+UID:49cabcf57b713ff1eee32919846b3f3e@bitrix
 SUMMARY:Ямолод.Академия // Караваева // Картель
 DESCRIPTION:
 LOCATION:
@@ -1531,7 +1531,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251115T120000Z
 DTEND;VALUE=DATE-TIME:20251115T140000Z
 DTSTAMP:20251112T033900Z
-UID:52f986063fe165af63844481a05ae145@bitrix
+UID:394edc7cbc4303991574a14ee5dc1d5f@bitrix
 SUMMARY:М.к. по созданию Лошадки из бисера на Новогоднюю ёлку. ЯптикОлеся/Лавренов
 DESCRIPTION:
 LOCATION:
@@ -1543,7 +1543,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251111T080000Z
 DTEND;VALUE=DATE-TIME:20251111T090000Z
 DTSTAMP:20251110T095700Z
-UID:5fa61b1eb1936023dfca0b27a65c71d8@bitrix
+UID:2a599a561e236a112491c96da92aa834@bitrix
 SUMMARY:Галумова обучение
 DESCRIPTION:
 LOCATION:
@@ -1555,7 +1555,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251123T080000Z
 DTEND;VALUE=DATE-TIME:20251123T110000Z
 DTSTAMP:20251110T101400Z
-UID:ef4a80f80aab42b4de5c10e50a2979f5@bitrix
+UID:12567a4c73bd84743f0207a7cb2f7fb4@bitrix
 SUMMARY:Съёмка проекта для Гранта /Лавренов
 DESCRIPTION:
 LOCATION:
@@ -1567,7 +1567,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251211T050000Z
 DTEND;VALUE=DATE-TIME:20251211T124500Z
 DTSTAMP:20251113T052900Z
-UID:4d82da2c36ebd1bafcb8cd679b0ca91d@bitrix
+UID:26ca51d8e28085e529a328410e62d65e@bitrix
 SUMMARY:КВН
 DESCRIPTION:
 LOCATION:
@@ -1579,7 +1579,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251118T131100Z
 DTEND;VALUE=DATE-TIME:20251118T170000Z
 DTSTAMP:20251114T081000Z
-UID:a71b29fdc0b895ec3110c3c44dce8042@bitrix
+UID:85fde6f8914eee1930c7f04b891bde16@bitrix
 SUMMARY:Индивидуальная бронь
 DESCRIPTION:
 LOCATION:
@@ -1591,7 +1591,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251117T130000Z
 DTEND;VALUE=DATE-TIME:20251117T140000Z
 DTSTAMP:20251117T021400Z
-UID:2e04634aaf3b72857b08d01c02605b8f@bitrix
+UID:2d823cf7c105f711f46a7e12c6c574d3@bitrix
 SUMMARY:Встреча со всеми резидентами!
 DESCRIPTION:
 LOCATION:
@@ -1603,7 +1603,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251119T100000Z
 DTEND;VALUE=DATE-TIME:20251119T110000Z
 DTSTAMP:20251119T015000Z
-UID:3198338c46116d0d00db982f25c5f5bf@bitrix
+UID:cbf373126255bbec2a3a00588c421847@bitrix
 SUMMARY:Совещание по Лейблу в кабинете у Анны Губер
 DESCRIPTION:
 LOCATION:
@@ -1615,7 +1615,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251204T070000Z
 DTEND;VALUE=DATE-TIME:20251204T110000Z
 DTSTAMP:20251203T065800Z
-UID:659f3b2899290538c29a735dd297d12a@bitrix
+UID:8134f7fe0cb898ed0aa85fd0fbbe3bf9@bitrix
 SUMMARY:Консультативный совет по вопросам этноконфессиональной политики при Губернаторе ЯНАО // Елисеева // Лабунская
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -1627,7 +1627,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251228T080000Z
 DTEND;VALUE=DATE-TIME:20251228T160000Z
 DTSTAMP:20251222T024200Z
-UID:568ac79b0ddce2700e8f0702265aa779@bitrix
+UID:ef12308577d167779b16da434ff8a97b@bitrix
 SUMMARY:Импров. Арктик привоз ЭКСПЕРТА
 DESCRIPTION:
 LOCATION:
@@ -1639,7 +1639,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251228T050000Z
 DTEND;VALUE=DATE-TIME:20251228T090000Z
 DTSTAMP:20251222T062100Z
-UID:9cdc7ba662ebdd4ac846f43391cf2840@bitrix
+UID:3bd7c6d894f85c4dd1b1bfd3a9d487b8@bitrix
 SUMMARY:Импров. Арктик привоз ЭКСПЕРТА
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -1651,7 +1651,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251203T110000Z
 DTEND;VALUE=DATE-TIME:20251203T140000Z
 DTSTAMP:20251118T063900Z
-UID:eb0946cac91fdfe1f8355a9219da79a7@bitrix
+UID:f5b4005857d7284c237e33f1ad40d6ac@bitrix
 SUMMARY:Школа ЯМ // Графический дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -1663,7 +1663,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251206T080000Z
 DTEND;VALUE=DATE-TIME:20251206T110000Z
 DTSTAMP:20251201T010300Z
-UID:1e372f911f66b83c10b46343a4991eae@bitrix
+UID:8f970b014d5942c2eb7eac02caa35773@bitrix
 SUMMARY:Школа ЯМ // Графический дизайн
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SA;UNTIL=20260102;WKST=MO
@@ -1676,7 +1676,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251210T110000Z
 DTEND;VALUE=DATE-TIME:20251210T140000Z
 DTSTAMP:20251118T091000Z
-UID:a23699eb6b9d248898c96d2230b5b7fe@bitrix
+UID:aa92d5416a541f9622064e465e9ae417@bitrix
 SUMMARY:Школа ЯМ // Графический дизайн
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=WE;UNTIL=20260102;WKST=MO
@@ -1689,7 +1689,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251129T120000Z
 DTEND;VALUE=DATE-TIME:20251129T150000Z
 DTSTAMP:20251119T015200Z
-UID:f9473a5c1d45a5fb377ce920ba9951d4@bitrix
+UID:aa03de57b4e06575af97b498cd556bd7@bitrix
 SUMMARY:Импров. Арктик
 DESCRIPTION:
 LOCATION:
@@ -1701,7 +1701,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251205T080000Z
 DTEND;VALUE=DATE-TIME:20251205T140000Z
 DTSTAMP:20251119T071700Z
-UID:2f7aaa9b832bc2e13542fc53fcd14bdb@bitrix
+UID:3869424d839b5173a7bb490f7d0478c2@bitrix
 SUMMARY:Лаборатория Т. Макарова
 DESCRIPTION:
 LOCATION:
@@ -1713,7 +1713,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251129T090000Z
 DTEND;VALUE=DATE-TIME:20251129T110000Z
 DTSTAMP:20251129T005400Z
-UID:d3ef35ed7db3eec9ded918207094b24a@bitrix
+UID:080f84c7c1435ffd19dc9b4f7510c811@bitrix
 SUMMARY:Эксклюзивный обвес на сумку своими руками. Приятный творческий проект на котором проведешь время с подругой, мамой или любимой дочкой. Артеева
 DESCRIPTION:
 LOCATION:
@@ -1725,7 +1725,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260116T120000Z
 DTEND;VALUE=DATE-TIME:20260116T140000Z
 DTSTAMP:20251120T090100Z
-UID:4d67c864d3f6e3e8dfafbf73360e52ec@bitrix
+UID:06daccd1448392bf46393df003581068@bitrix
 SUMMARY:Монтаж выставка Т. Макаровой
 DESCRIPTION:
 LOCATION:
@@ -1737,7 +1737,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260117T130000Z
 DTEND;VALUE=DATE-TIME:20260117T140000Z
 DTSTAMP:20251120T090000Z
-UID:1e5d63f95a1dc88a259e4bdf621494d6@bitrix
+UID:8b6b3326f23b81c1dd44d4d0855c7e5d@bitrix
 SUMMARY:Выставка Т. Макаровой
 DESCRIPTION:
 LOCATION:
@@ -1749,7 +1749,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260316T040000Z
 DTEND;VALUE=DATE-TIME:20260329T170000Z
 DTSTAMP:20251121T030400Z
-UID:e3653da5bd9d3476f488c66647c78e40@bitrix
+UID:a39b0fffc89593f1b1407dc27c72b351@bitrix
 SUMMARY:Муниципальная выставка-конкурс современного искусства
 DESCRIPTION:
 LOCATION:
@@ -1761,7 +1761,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260106T140000Z
 DTEND;VALUE=DATE-TIME:20260106T180000Z
 DTSTAMP:20251126T051000Z
-UID:b2ea97efacf1d88176ab0a305415d502@bitrix
+UID:82b2fe16c75659f2a2e839a0e355e6bc@bitrix
 SUMMARY:"ДНК" вокальная студия Регулярные занятия
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU;UNTIL=20260113;WKST=MO
@@ -1774,7 +1774,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260108T140000Z
 DTEND;VALUE=DATE-TIME:20260108T180000Z
 DTSTAMP:20251126T051100Z
-UID:2aa8f2064b3c74adefed8a5c439a45dd@bitrix
+UID:a694b3b0ae26c8d4733a6675f460e5b0@bitrix
 SUMMARY:"ДНК" Вокальная студия Регулярные занятия
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TH;UNTIL=20260115;WKST=MO
@@ -1787,7 +1787,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260105T130000Z
 DTEND;VALUE=DATE-TIME:20260105T160000Z
 DTSTAMP:20260114T032700Z
-UID:45a7eb2564b90972f6ff3838fba12b81@bitrix
+UID:f030bb880a6fbe728bc4f02ee33576ef@bitrix
 SUMMARY:"Импро.Арктик" театр импровизации Регулярные занятия
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=MO;UNTIL=20260119;WKST=MO
@@ -1800,7 +1800,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260107T130000Z
 DTEND;VALUE=DATE-TIME:20260107T160000Z
 DTSTAMP:20260114T033100Z
-UID:90d4fbde90c661fa3f7382b8e86da657@bitrix
+UID:b5bbffa591ad60633ddb4084b17aa0e0@bitrix
 SUMMARY:"Импро.Арктик" театр импровизации Регулярные занятия
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=WE;UNTIL=20260121;WKST=MO
@@ -1813,7 +1813,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260113T140000Z
 DTEND;VALUE=DATE-TIME:20260113T170000Z
 DTSTAMP:20260114T032800Z
-UID:a7428fe8d6abac96d2c0084f96c82321@bitrix
+UID:6333a614f58b6cb37599cb294a618d54@bitrix
 SUMMARY:"ДНК" вокальная студия Регулярные занятия
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU;UNTIL=20260120;WKST=MO
@@ -1826,7 +1826,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260115T140000Z
 DTEND;VALUE=DATE-TIME:20260115T170000Z
 DTSTAMP:20260114T033200Z
-UID:d41218eac198c9eb0e7743ce5961f2d1@bitrix
+UID:6816f17a0b9226eaa8f4ca572d5c1166@bitrix
 SUMMARY:"ДНК" вокальная студия Регулярные занятия
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TH;UNTIL=20260122;WKST=MO
@@ -1839,7 +1839,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251123T113000Z
 DTEND;VALUE=DATE-TIME:20251123T180000Z
 DTSTAMP:20251122T135300Z
-UID:64bcfcbcc41a2ac5b503ee97d528ef32@bitrix
+UID:296d3914d0087cff2e3d94200b05edc0@bitrix
 SUMMARY:Штаб оргов Ямолод.Конф (регионы)
 DESCRIPTION:
 LOCATION:
@@ -1851,7 +1851,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251127T030000Z
 DTEND;VALUE=DATE-TIME:20251127T103000Z
 DTSTAMP:20251126T080700Z
-UID:a0ba5c976795ce874f343b1f0a5f8d0c@bitrix
+UID:b3c8033445214ddc3b9ae710c56fea45@bitrix
 SUMMARY:Ямолод.Конф (регионы)
 DESCRIPTION:
 LOCATION:
@@ -1863,7 +1863,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251219T080000Z
 DTEND;VALUE=DATE-TIME:20251219T140000Z
 DTSTAMP:20251126T053700Z
-UID:6cb663757de399b2d5aa77abed8b1cfd@bitrix
+UID:cc5d38b681cf9dfac6a6306312983d73@bitrix
 SUMMARY:Лаборатория Т. Макарова
 DESCRIPTION:
 LOCATION:
@@ -1875,7 +1875,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251129T060000Z
 DTEND;VALUE=DATE-TIME:20251129T090000Z
 DTSTAMP:20251203T104400Z
-UID:89c2addbe828d40cf73c926f558ccbb6@bitrix
+UID:4a233a06bc12d8167e0788137fce6642@bitrix
 SUMMARY:ДНК
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SA;UNTIL=20251227;WKST=MO
@@ -1888,7 +1888,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251202T130000Z
 DTEND;VALUE=DATE-TIME:20251202T170000Z
 DTSTAMP:20251201T065000Z
-UID:7f459e16edab9f5b238a7ae9b18bfaf1@bitrix
+UID:dc24df0038da1cdd5791b258e346c9e7@bitrix
 SUMMARY:ДНК
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU;UNTIL=20251227;WKST=MO
@@ -1901,7 +1901,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251204T050000Z
 DTEND;VALUE=DATE-TIME:20251204T060000Z
 DTSTAMP:20251202T072600Z
-UID:902f17404d6fcc95b5d53a5cb6438541@bitrix
+UID:bb2b249fe790d800a7b58eeccb716ea9@bitrix
 SUMMARY:Защита кандидатов в резиденты
 DESCRIPTION:
 LOCATION:
@@ -1913,7 +1913,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251203T140000Z
 DTEND;VALUE=DATE-TIME:20251203T153000Z
 DTSTAMP:20251203T075800Z
-UID:a9a238c7928974680b0e104e41ab5bf7@bitrix
+UID:70e3886bf398f6f6dbd79af75d88b3f8@bitrix
 SUMMARY:Подготовка к Дню инклюзии/Тишкина
 DESCRIPTION:
 LOCATION:
@@ -1925,7 +1925,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251205T140000Z
 DTEND;VALUE=DATE-TIME:20251205T153000Z
 DTSTAMP:20251202T093700Z
-UID:b9e8166f23c1d42d60bca56e4aeb75c6@bitrix
+UID:5708d4496a336b8d3c934f4f6cee69c7@bitrix
 SUMMARY:Репетиция НГ (Женя, Тим, Маша) Снежки
 DESCRIPTION:
 LOCATION:
@@ -1937,7 +1937,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251205T150000Z
 DTEND;VALUE=DATE-TIME:20251205T160000Z
 DTSTAMP:20251204T113400Z
-UID:ec01093385b13210da7682774fdf98bb@bitrix
+UID:70afa641313075f23545facb8b6c6740@bitrix
 SUMMARY:Репетиция Маленького принца
 DESCRIPTION:
 LOCATION:
@@ -1949,7 +1949,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251221T070000Z
 DTEND;VALUE=DATE-TIME:20251221T130000Z
 DTSTAMP:20251218T082000Z
-UID:e7f6c65f0dbf4cc77f338f65fa77d37b@bitrix
+UID:65e16e74df365db9fdb99abc4d9ae3b4@bitrix
 SUMMARY:Школа ЯМ // Геймдизайн
 DESCRIPTION:
 LOCATION:
@@ -1961,7 +1961,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251226T130000Z
 DTEND;VALUE=DATE-TIME:20251226T170000Z
 DTSTAMP:20251212T030200Z
-UID:f59be254fdc673cc465c4c89e20e5886@bitrix
+UID:6796b15b9153b9b8baf231b369370101@bitrix
 SUMMARY:Мероприятие Темченко
 DESCRIPTION:
 LOCATION:
@@ -1973,7 +1973,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251212T073000Z
 DTEND;VALUE=DATE-TIME:20251212T170000Z
 DTSTAMP:20251212T054800Z
-UID:37d0afa85eb0fd989b2113bfd06ae479@bitrix
+UID:2dfb0b7b9b4c0dfabcd3cb9f59575b2c@bitrix
 SUMMARY:Стратегическая сессия по вопросам развития механизмов и инструментов в подготовке специалистов по работе с молодёжью в субъектах РФ // Караваева // Лабунская
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -1985,7 +1985,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251213T073000Z
 DTEND;VALUE=DATE-TIME:20251214T103000Z
 DTSTAMP:20251212T055000Z
-UID:27f835b4f8ef2b3d1db49f1ae502f013@bitrix
+UID:3ed92a017238fc70c175ce672e4ab3d0@bitrix
 SUMMARY:Стратегическая сессия по вопросам развития механизмов и инструментов в подготовке специалистов по работе с молодёжью в субъектах РФ // Караваева // Лабунская
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -1997,7 +1997,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251227T080000Z
 DTEND;VALUE=DATE-TIME:20251227T130000Z
 DTSTAMP:20251222T061800Z
-UID:c9a8aef93f6ab0d131e2bb2366542a61@bitrix
+UID:b72628ac5d967eaf989ed9d1dcc8a76d@bitrix
 SUMMARY:Импров. Арктик привоз ЭКСПЕРТА
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2009,7 +2009,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20251227T143000Z
 DTEND;VALUE=DATE-TIME:20251227T153000Z
 DTSTAMP:20251222T061800Z
-UID:a711ac12f32da58abcf9502f813a1c75@bitrix
+UID:0d4d7130a0461d42fd12460297b28a0e@bitrix
 SUMMARY:Импров. Арктик ШОУ (закрытое)
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2021,7 +2021,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260103T093000Z
 DTEND;VALUE=DATE-TIME:20260103T120000Z
 DTSTAMP:20251230T050900Z
-UID:46f30ac7ed1880c1dcae7f21b42c63fe@bitrix
+UID:49e3c6f1d89cb20e6d3eff5f028a5039@bitrix
 SUMMARY:ИмпровАрктик
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2033,7 +2033,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260110T093000Z
 DTEND;VALUE=DATE-TIME:20260110T120000Z
 DTSTAMP:20251230T051000Z
-UID:43adc87cf2a3a418c5f57a6e91766d35@bitrix
+UID:ac7a58e92e745ff687db8e1cdc55dd69@bitrix
 SUMMARY:"Импро.Арктик" театр импровизации Регулярные занятия
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2045,7 +2045,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260118T093000Z
 DTEND;VALUE=DATE-TIME:20260118T140000Z
 DTSTAMP:20260114T040800Z
-UID:f1f5ba6e6afc3d8424ce809dac02ec9c@bitrix
+UID:ddb60c21c3c4605fed2bea691174d51f@bitrix
 SUMMARY:ИмпровАрктик
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2057,7 +2057,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260115T140000Z
 DTEND;VALUE=DATE-TIME:20260115T170000Z
 DTSTAMP:20260113T064200Z
-UID:6ee0af9c02355cf2b1203ed0264f726d@bitrix
+UID:78c6b566f8cfdfb2241eeb44ffd883ec@bitrix
 SUMMARY:Тишкина репетиция открытия года Героев
 DESCRIPTION:
 LOCATION:
@@ -2069,7 +2069,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260126T040000Z
 DTEND;VALUE=DATE-TIME:20260126T130000Z
 DTSTAMP:20260120T065000Z
-UID:18fa2196e4774c2b6a8cc2b6021b59a0@bitrix
+UID:e57953217f64d2252269f10a395cfed9@bitrix
 SUMMARY:Стажёры и наставники. отв.  Лабунская/Казакова
 DESCRIPTION:
 LOCATION:Арт-резиденция Медиастудия
@@ -2081,7 +2081,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260121T130000Z
 DTEND;VALUE=DATE-TIME:20260121T160000Z
 DTSTAMP:20260513T025500Z
-UID:2035b064184763905d10568b39eb15c3@bitrix
+UID:0066ab8bdd35a6f7757f337fff337a15@bitrix
 SUMMARY:"Импро.Арктик" театр импровизации Регулярные занятия
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=WE;UNTIL=20260513;WKST=MO
@@ -2094,7 +2094,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260213T070000Z
 DTEND;VALUE=DATE-TIME:20260213T130000Z
 DTSTAMP:20260119T081500Z
-UID:8c4c6e92534d064cf27d4e2bc95ddaf9@bitrix
+UID:45f7f38bd997b852ef73641639022f8e@bitrix
 SUMMARY:Демонтаж выставки Т. Макаровой. Монтаж выставки О. Киселёвой
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2106,7 +2106,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260213T133000Z
 DTEND;VALUE=DATE-TIME:20260213T143000Z
 DTSTAMP:20260211T015000Z
-UID:fbd0dd55354220b2108f838b833157c9@bitrix
+UID:ca6e1ceff004ec7ae0dcea4a2cc057ad@bitrix
 SUMMARY:Открытие выставки О. Киселёвой
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2118,7 +2118,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260123T140000Z
 DTEND;VALUE=DATE-TIME:20260123T160000Z
 DTSTAMP:20260119T094000Z
-UID:52a7f7061be3dd464689bf517ff00b3f@bitrix
+UID:d81e9489164e8ceec981a23740bbfab6@bitrix
 SUMMARY:Импро.Арктик
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2130,7 +2130,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260124T110000Z
 DTEND;VALUE=DATE-TIME:20260124T140000Z
 DTSTAMP:20260119T094100Z
-UID:3a5c453e39dba4b15cc901851943c7dc@bitrix
+UID:e2b5f5520dde318e5fe057dfef9fd41a@bitrix
 SUMMARY:"Импро.Арктик" театр импровизации Регулярные занятия
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2142,7 +2142,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260125T110000Z
 DTEND;VALUE=DATE-TIME:20260125T140000Z
 DTSTAMP:20260119T094100Z
-UID:8fde255a3556d291f279875d543a26ef@bitrix
+UID:86199bff69bfce0925df25301deeee0f@bitrix
 SUMMARY:Импро.Арктик
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2154,7 +2154,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260201T110000Z
 DTEND;VALUE=DATE-TIME:20260201T140000Z
 DTSTAMP:20260119T094300Z
-UID:939a3b766bcd45b75ada83258cd7766f@bitrix
+UID:3ab3570a5fde00ec5b8b6a1a9649b070@bitrix
 SUMMARY:Импро.Арктик
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2166,7 +2166,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260130T130000Z
 DTEND;VALUE=DATE-TIME:20260130T150000Z
 DTSTAMP:20260119T094900Z
-UID:e3d303bce9daa3d6f160219e172de8ab@bitrix
+UID:1f2337d7521344712b93676b978b857e@bitrix
 SUMMARY:Импро.Арктик
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2178,7 +2178,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260215T110000Z
 DTEND;VALUE=DATE-TIME:20260215T130000Z
 DTSTAMP:20260205T031700Z
-UID:e680d4bf2bd76926035b271f88f2c865@bitrix
+UID:321d94abc6f4b585d406ae750c3610fd@bitrix
 SUMMARY:Школа вожатых Ямала // Карсанов // Лабунская
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2190,7 +2190,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260220T133000Z
 DTEND;VALUE=DATE-TIME:20260220T153000Z
 DTSTAMP:20260205T031400Z
-UID:ec387ce41ef8e3f326b6cba70d7aec0f@bitrix
+UID:b1ba1e9107486dd9e203e0cde5161558@bitrix
 SUMMARY:Школа вожатых Ямала // Карсанов // Лабунская
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2202,7 +2202,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260320T133000Z
 DTEND;VALUE=DATE-TIME:20260320T153000Z
 DTSTAMP:20260205T032600Z
-UID:855bb54c7a413e7cfc48d98205d60fe2@bitrix
+UID:ff7a36fa64c76df72ab1c99221be6d1c@bitrix
 SUMMARY:Школа вожатых Ямала // Карсанов // Картель
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2214,7 +2214,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260207T070000Z
 DTEND;VALUE=DATE-TIME:20260207T090000Z
 DTSTAMP:20260203T010800Z
-UID:d55e197d603b58396056b10a28bf28e0@bitrix
+UID:adba710e8d6e752aa2cca45684536c0f@bitrix
 SUMMARY:Благотворительный марафон
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2226,7 +2226,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260308T120000Z
 DTEND;VALUE=DATE-TIME:20260308T160000Z
 DTSTAMP:20260205T032400Z
-UID:9771273df10459b78c714ca5c2501a4b@bitrix
+UID:54e105ad183fa642737fd66664d357f2@bitrix
 SUMMARY:Школя вожатых Ямала // Карсанов // Картель
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2238,7 +2238,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260216T060000Z
 DTEND;VALUE=DATE-TIME:20260216T070000Z
 DTSTAMP:20260205T024100Z
-UID:f5a61374581f958b8ee05384287fb2a6@bitrix
+UID:b19df63619b096cc9699511ac2300417@bitrix
 SUMMARY:Р // Форум отчетно-программной кампании партии Единая Россия // Беликова // Лабунская
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2250,7 +2250,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260331T040000Z
 DTEND;VALUE=DATE-TIME:20260331T133000Z
 DTSTAMP:20260205T033000Z
-UID:a08149c61f6ebb9fe6a688f74db68871@bitrix
+UID:90e421b0a9de09b3da0fdce9d49cf2d3@bitrix
 SUMMARY:Р // Семинар Ямолод.Инициативы для мун. координаторов по развитию соц.проектирования // Иванова // Картель
 DESCRIPTION:
 RRULE:FREQ=DAILY;INTERVAL=1;UNTIL=20260404;WKST=MO
@@ -2263,7 +2263,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260206T090000Z
 DTEND;VALUE=DATE-TIME:20260206T130000Z
 DTSTAMP:20260203T102600Z
-UID:fa467c7513fe10eafdf59c0df1e98ed9@bitrix
+UID:83d3f9fbe7c2c5c1e34081a976c8023c@bitrix
 SUMMARY:Пятничный лекторий "Архитектура образовательных программ" // Шустовских
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2275,7 +2275,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260208T100000Z
 DTEND;VALUE=DATE-TIME:20260208T120000Z
 DTSTAMP:20260203T011000Z
-UID:c3566217aa42cfe27bcb7ffcd8e2738b@bitrix
+UID:e09b7eae9fca627bd4424b907f9c43a3@bitrix
 SUMMARY:Благотворительный марафон
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2287,7 +2287,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260208T121500Z
 DTEND;VALUE=DATE-TIME:20260208T141500Z
 DTSTAMP:20260203T034800Z
-UID:79983675167204c887be4d0a09309d25@bitrix
+UID:a9ead3d847f260270a9da929a3263585@bitrix
 SUMMARY:"Импро.Арктик" театр импровизации Регулярные занятия
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2299,7 +2299,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260205T053000Z
 DTEND;VALUE=DATE-TIME:20260205T060000Z
 DTSTAMP:20260204T091600Z
-UID:a35f50a7e12fee91e93f0e4c5be1fc49@bitrix
+UID:25aa64a97474e2967c47d609add9fc5d@bitrix
 SUMMARY:Важный разговор
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2311,7 +2311,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260503T080000Z
 DTEND;VALUE=DATE-TIME:20260503T160000Z
 DTSTAMP:20260204T095300Z
-UID:011e07d1e16d409f898308de24def4e1@bitrix
+UID:d9b2d2eafeb07c72185bcd659c79fd1e@bitrix
 SUMMARY:"Импров.Арктик" театр импровизации ИНТЕНСИВ
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2323,7 +2323,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260205T060000Z
 DTEND;VALUE=DATE-TIME:20260205T130000Z
 DTSTAMP:20260205T040900Z
-UID:df9a296f475790a5b518cc48203b00d7@bitrix
+UID:624d7c6aa81ac120106e6e5612e05c66@bitrix
 SUMMARY:запись интервью для фильма про юбилей
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2335,7 +2335,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260214T070000Z
 DTEND;VALUE=DATE-TIME:20260214T090000Z
 DTSTAMP:20260205T062400Z
-UID:863ee1df18714c93bee204504e6c7d01@bitrix
+UID:48c386cb27a6f40db1734336b835d9fc@bitrix
 SUMMARY:Мастер-класс Киселёва
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2347,7 +2347,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260211T040000Z
 DTEND;VALUE=DATE-TIME:20260211T070000Z
 DTSTAMP:20260210T074800Z
-UID:235b75effcd9a8a25710478f011e6a0f@bitrix
+UID:736d371e8006f4cf3e6e03c0eb17b4c6@bitrix
 SUMMARY:Геймдизайн Школа ЯМ
 DESCRIPTION:
 LOCATION:
@@ -2359,7 +2359,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260217T120000Z
 DTEND;VALUE=DATE-TIME:20260217T130000Z
 DTSTAMP:20260211T093300Z
-UID:c6e0429be69e57b5bd73d109130139bb@bitrix
+UID:5a147f7dce83f1748d1a354e692461d2@bitrix
 SUMMARY:Генерация идей + создание карты проекта/С. Иванова
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2371,7 +2371,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260216T100000Z
 DTEND;VALUE=DATE-TIME:20260216T113000Z
 DTSTAMP:20260216T014400Z
-UID:2909b8c3bb9c658f6141597bc968b385@bitrix
+UID:57b060386c260f4a966c7e54d075f524@bitrix
 SUMMARY:ГПД
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2383,7 +2383,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260223T130000Z
 DTEND;VALUE=DATE-TIME:20260223T160000Z
 DTSTAMP:20260216T063100Z
-UID:4644e2a0e79722cf5c2593d564988cd6@bitrix
+UID:c341af2b5752770d45218c30e3ef11d3@bitrix
 SUMMARY:В. Горшкова "Заметки"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2395,7 +2395,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260216T130000Z
 DTEND;VALUE=DATE-TIME:20260216T160000Z
 DTSTAMP:20260216T063200Z
-UID:2a42a98c4c8a8d5b67016d0c6918af42@bitrix
+UID:b73ffefc70c62ccdd5981c9e6504625d@bitrix
 SUMMARY:В. Горшкова "Заметки"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2407,7 +2407,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260218T130000Z
 DTEND;VALUE=DATE-TIME:20260218T160000Z
 DTSTAMP:20260216T063200Z
-UID:71c5d84a748b04df65f9a23a13b0ad64@bitrix
+UID:613637696b7262f570fbd208763b2e05@bitrix
 SUMMARY:В. Горшкова "Заметки"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2419,7 +2419,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260221T140000Z
 DTEND;VALUE=DATE-TIME:20260221T170000Z
 DTSTAMP:20260216T063300Z
-UID:32672e88246b666133028aac000d4b4d@bitrix
+UID:2a2afcfff2de470bd279c4d2852d7ae9@bitrix
 SUMMARY:В. Горшкова "Заметки"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2431,7 +2431,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261127T140000Z
 DTEND;VALUE=DATE-TIME:20261127T161500Z
 DTSTAMP:20261124T033200Z
-UID:5b434b31103c455fa5ac84430f28caf4@bitrix
+UID:0242d7c118418c19069be4e0f80d7c98@bitrix
 SUMMARY:Р // Ямальский арт-фестиваль // Серасхова //
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2443,7 +2443,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261128T050000Z
 DTEND;VALUE=DATE-TIME:20261128T163000Z
 DTSTAMP:20261124T033900Z
-UID:5a4808230765925771cdfe7adda01e89@bitrix
+UID:5b1630fd972dcb2ffcd4cfde9f204511@bitrix
 SUMMARY:Р // Ямальский арт-фестиваль // Серасхова //
 DESCRIPTION:
 LOCATION:Медиа-студия арт-резиденции
@@ -2455,7 +2455,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261129T043000Z
 DTEND;VALUE=DATE-TIME:20261129T153000Z
 DTSTAMP:20261124T034000Z
-UID:b4ea26d74dfe2c573bf3eb72f93d6a68@bitrix
+UID:c4154e1af0b97b749b8a42c0e78ad2b5@bitrix
 SUMMARY:Р // Ямальский арт-фестиваль // Серасхова //
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2467,7 +2467,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260224T060000Z
 DTEND;VALUE=DATE-TIME:20260224T080000Z
 DTSTAMP:20260217T064600Z
-UID:4e33eab148f75abadb432c5bf94c3d0a@bitrix
+UID:3f7921e6ae38f5c9eb16959c337fb395@bitrix
 SUMMARY:кофе брейк/ Лабунская
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2479,7 +2479,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260224T120000Z
 DTEND;VALUE=DATE-TIME:20260224T140000Z
 DTSTAMP:20260217T064600Z
-UID:c99cca35fd05b067e5f7798e5ac7624f@bitrix
+UID:6a2b0c38e0ca9b0a01f29f0bd725b9df@bitrix
 SUMMARY:кофе брейк/ Лабунская
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2491,7 +2491,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260219T075000Z
 DTEND;VALUE=DATE-TIME:20260219T090500Z
 DTSTAMP:20260219T022700Z
-UID:beeea162d3463a9a40b21419b76d7019@bitrix
+UID:36ed869fcd85b87ad8f40eb740c37ba5@bitrix
 SUMMARY:"ДНК" вокальная студия Регулярные занятия
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2503,7 +2503,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260219T070000Z
 DTEND;VALUE=DATE-TIME:20260219T074500Z
 DTSTAMP:20260219T022900Z
-UID:efad6d3da9a0bb28d2f4dbe4644300c3@bitrix
+UID:9c6cac26513f6a8da90fe96461d13949@bitrix
 SUMMARY:А. Румянцева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2515,7 +2515,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260220T110000Z
 DTEND;VALUE=DATE-TIME:20260220T120000Z
 DTSTAMP:20260219T040500Z
-UID:4e5664b20f131a1098f3111895e2f149@bitrix
+UID:5ddb4cd4965c38aa459c81bcf46e66a0@bitrix
 SUMMARY:Рабочая встреча отдела по форумной компании.  ОТВ Либман
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2527,7 +2527,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260430T030000Z
 DTEND;VALUE=DATE-TIME:20260430T170000Z
 DTSTAMP:20260219T074500Z
-UID:14e33914c9060b9df85e2293b07cab1a@bitrix
+UID:3437221c256b662140c5030db9cb5345@bitrix
 SUMMARY:Семинар-совещание для руководителей КМФ: Журналистика новых медиа, Медиастудия, Музыкальная студия, Графический дизайн, Саунд дизайн, Комедийное сообщество, Театральная студия)
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2539,7 +2539,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260227T133000Z
 DTEND;VALUE=DATE-TIME:20260227T160000Z
 DTSTAMP:20260226T070800Z
-UID:d39662826aa840e6b584084bc0b9e842@bitrix
+UID:a7f3c742cd4d8332012ebe364f501e6e@bitrix
 SUMMARY:Предзащита резидентов
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2551,7 +2551,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260226T150000Z
 DTEND;VALUE=DATE-TIME:20260226T180000Z
 DTSTAMP:20260226T073400Z
-UID:3b96595242b9a615712852e7e1353175@bitrix
+UID:5115dc6eb78c864dcee2bcdd7a9eb199@bitrix
 SUMMARY:"ДНК" вокальная студия Регулярные занятия
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2563,7 +2563,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260226T140000Z
 DTEND;VALUE=DATE-TIME:20260226T150000Z
 DTSTAMP:20260226T073500Z
-UID:d872f3b388416fbd468b28dcac7d7055@bitrix
+UID:621d07794b826a45f811bc45fa313000@bitrix
 SUMMARY:Репетиция К. Тишкиной
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2575,7 +2575,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260306T120000Z
 DTEND;VALUE=DATE-TIME:20260306T130000Z
 DTSTAMP:20260303T014300Z
-UID:158d809e94cef337c1af382688ecfb7b@bitrix
+UID:dbc7a04ff6fe5e1f16111a8e86766eaf@bitrix
 SUMMARY:Лаборатория короткой формы импровизации «Слово за слово» / Лавренов / Скнарь
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2587,7 +2587,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260307T090000Z
 DTEND;VALUE=DATE-TIME:20260307T160000Z
 DTSTAMP:20260303T014400Z
-UID:95a83bcf52a7f3575482b5f44562b216@bitrix
+UID:263ce9ddad26650d7ad3187d90a8dd20@bitrix
 SUMMARY:Лаборатория короткой формы импровизации «Слово за слово» / Лавренов / Скнарь
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2599,7 +2599,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260309T080000Z
 DTEND;VALUE=DATE-TIME:20260309T140000Z
 DTSTAMP:20260303T014700Z
-UID:6cf80aca853c3907e442ad8284fa8850@bitrix
+UID:1ed5bd1625ff585f45f0774e2a0f92f4@bitrix
 SUMMARY:Лаборатория короткой формы импровизации «Слово за слово» / Лавренов / Скнарь
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2611,7 +2611,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260418T060000Z
 DTEND;VALUE=DATE-TIME:20260418T073000Z
 DTSTAMP:20260318T065200Z
-UID:6f2a24cf2586e27788208e34e2b7e3dd@bitrix
+UID:c202e0ee27f8b9f62d2cc95c34d8c270@bitrix
 SUMMARY:Кофе брейк / Лабунская
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2623,7 +2623,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260317T143000Z
 DTEND;VALUE=DATE-TIME:20260317T173000Z
 DTSTAMP:20260303T064300Z
-UID:b274b9d7e94af26e3088a792a97ac0cb@bitrix
+UID:0cb3cf5ecb8636784b71805f8b512cf0@bitrix
 SUMMARY:"ДНК" вокальная студия Регулярные занятия
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2635,7 +2635,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260317T130000Z
 DTEND;VALUE=DATE-TIME:20260317T143000Z
 DTSTAMP:20260317T061500Z
-UID:56e6b3924ac8b7247bb2e6ff19e3b0fa@bitrix
+UID:b85573a31ced859f85215625962c4b58@bitrix
 SUMMARY:М.к. в рамках Конференции
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2647,7 +2647,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260305T043000Z
 DTEND;VALUE=DATE-TIME:20260305T050000Z
 DTSTAMP:20260304T072600Z
-UID:ae96c2d59986dc18c94862284f24604a@bitrix
+UID:3bbff8d89a006477f22edc94cee1bb3b@bitrix
 SUMMARY:Деловая встреча
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2659,7 +2659,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260304T132000Z
 DTEND;VALUE=DATE-TIME:20260304T160000Z
 DTSTAMP:20260304T102000Z
-UID:66bed34ab03a8e7b81a4ea82f0a2eacf@bitrix
+UID:a45a04096b4f87813dc3948b69586805@bitrix
 SUMMARY:Костюмерка  для Сырасэв
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2671,7 +2671,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260305T130000Z
 DTEND;VALUE=DATE-TIME:20260305T170000Z
 DTSTAMP:20260305T032900Z
-UID:5e304b047011d5347d016a01d96bf51d@bitrix
+UID:6363c1a971542d2037b8c8ae203c640b@bitrix
 SUMMARY:регулярные занятия "ДНК"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2683,7 +2683,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260313T140000Z
 DTEND;VALUE=DATE-TIME:20260313T180000Z
 DTSTAMP:20260311T031900Z
-UID:2a8a58aa31580261f5980c7c497cfec8@bitrix
+UID:c8a9feeedfef2f49438c8db1ae9dcd6d@bitrix
 SUMMARY:Р // Итоговая конференция департамента будущего Ямолод.конф // Темченко
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2695,7 +2695,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260315T044000Z
 DTEND;VALUE=DATE-TIME:20260315T140000Z
 DTSTAMP:20260311T031900Z
-UID:b4bd185f0900ee8905caf6ff41293966@bitrix
+UID:712a3198274c81b39744396f5c71f048@bitrix
 SUMMARY:Р // Итоговая конференция департамента будущего Ямолод.конф // Темченко
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2707,7 +2707,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260322T090000Z
 DTEND;VALUE=DATE-TIME:20260322T110000Z
 DTSTAMP:20260409T103500Z
-UID:f4f8a74aaebff733f81800fdf742b5d2@bitrix
+UID:54950801f2f4d805cf6f79e26bdfdcb2@bitrix
 SUMMARY:"Импро.Арктик" театр импровизации Регулярные занятия
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SU;UNTIL=20260419;WKST=MO
@@ -2720,7 +2720,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260323T130000Z
 DTEND;VALUE=DATE-TIME:20260323T160000Z
 DTSTAMP:20260311T105200Z
-UID:50addabe1b1c6973b194205163f463ac@bitrix
+UID:33ba5ed8517a6c71888e7123fa2f42a3@bitrix
 SUMMARY:"Импро.Арктик" театр импровизации Регулярные занятия
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2732,7 +2732,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260312T074500Z
 DTEND;VALUE=DATE-TIME:20260312T090000Z
 DTSTAMP:20260409T140400Z
-UID:6e98c0a44bd3512054b0859100d8c3f6@bitrix
+UID:6b90b0e6149526afdc978e2029731321@bitrix
 SUMMARY:"ДНК" вокальная студия Регулярные занятия
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TH;UNTIL=20260423;WKST=MO
@@ -2745,7 +2745,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260312T123000Z
 DTEND;VALUE=DATE-TIME:20260312T140000Z
 DTSTAMP:20260312T015800Z
-UID:6d5c962daf0473cc1965329968177f72@bitrix
+UID:d0482b5f00aaaf7cc3fb13c9fd7fd365@bitrix
 SUMMARY:Репетиция капустника / М. Краснов
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2757,7 +2757,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260326T030000Z
 DTEND;VALUE=DATE-TIME:20260326T180000Z
 DTSTAMP:20260318T005000Z
-UID:103f1d6aa7a4335d8e08040fc826bc8b@bitrix
+UID:0620b7cc0beff2b2273e8e3f8bea9772@bitrix
 SUMMARY:IV образовательный модуль Программы развития кадрового управленческого резерва в области науки, технологий и высшего образования: «Природно-ресурсный потенциал Ямала – вызовы и возможности»
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2769,7 +2769,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260327T030000Z
 DTEND;VALUE=DATE-TIME:20260327T180000Z
 DTSTAMP:20260318T005300Z
-UID:1ed09611a7a479687b2836aae36567f3@bitrix
+UID:b282be196ed7046a27dfaca481e35002@bitrix
 SUMMARY:IV образовательный модуль Программы развития кадрового управленческого резерва в области науки, технологий и высшего образования: «Природно-ресурсный потенциал Ямала – вызовы и возможности»
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2781,7 +2781,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260412T123000Z
 DTEND;VALUE=DATE-TIME:20260412T153000Z
 DTSTAMP:20260327T091000Z
-UID:77ba7dc8f18e0391556504e55db5e032@bitrix
+UID:480060cd750e6b810d5107afbaaaa93a@bitrix
 SUMMARY:Импров.Арктик Шоу
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2793,7 +2793,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260324T063000Z
 DTEND;VALUE=DATE-TIME:20260324T073000Z
 DTSTAMP:20260324T034900Z
-UID:5c38da658b9f3e5d044490027ce404d6@bitrix
+UID:959492e31762eaf267454f4df7b51564@bitrix
 SUMMARY:"ДНК" вокальная студия Регулярные занятия
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU;UNTIL=20260331;WKST=MO
@@ -2806,7 +2806,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260325T100000Z
 DTEND;VALUE=DATE-TIME:20260325T130000Z
 DTSTAMP:20260325T041100Z
-UID:00f708bf686b482a8fe4564f53336d16@bitrix
+UID:7dced797d2ac79a76b1ee58ed15e569c@bitrix
 SUMMARY:Школа ЯМ \\ Геймдизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2818,7 +2818,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260328T140000Z
 DTEND;VALUE=DATE-TIME:20260328T160000Z
 DTSTAMP:20260409T102900Z
-UID:29804c964d7b825f915abfd0f7ce6bd8@bitrix
+UID:72f2ff8ea2a24c9d7b16395056341be5@bitrix
 SUMMARY:КЛМ Зёздный кадр" регулярные занятия
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SA;UNTIL=20260418;WKST=MO
@@ -2831,7 +2831,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260403T133000Z
 DTEND;VALUE=DATE-TIME:20260403T153000Z
 DTSTAMP:20260331T035200Z
-UID:f00e8041ae50388b208ac3f82dc90970@bitrix
+UID:1fa6482f87ac1b461590e866884c0f8f@bitrix
 SUMMARY:Школа вожатых
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2843,7 +2843,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260405T130000Z
 DTEND;VALUE=DATE-TIME:20260405T143000Z
 DTSTAMP:20260331T034600Z
-UID:9d5c08f24a2e733e419d8c6e38350c21@bitrix
+UID:523ddddf04406f1a9ef8a4b13368ba28@bitrix
 SUMMARY:Школа вожатых
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2855,7 +2855,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260408T040000Z
 DTEND;VALUE=DATE-TIME:20260408T070000Z
 DTSTAMP:20260409T105300Z
-UID:cd4930c1480f762fa10a5b8350c38465@bitrix
+UID:8288ea2647801d20efcc0fd70c651eb8@bitrix
 SUMMARY:Школа ЯМ / Геймдизайн
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=WE;UNTIL=20260415;WKST=MO
@@ -2868,7 +2868,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260404T070000Z
 DTEND;VALUE=DATE-TIME:20260404T140000Z
 DTSTAMP:20260409T142300Z
-UID:61dc94d189a11a5e349153a0b4adc5b0@bitrix
+UID:1baaaaf7eca76ab0cb7c035d98604200@bitrix
 SUMMARY:Школа ЯМ/Графический дизайн
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SA;UNTIL=20260411;WKST=MO
@@ -2881,7 +2881,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260412T070000Z
 DTEND;VALUE=DATE-TIME:20260412T130000Z
 DTSTAMP:20260409T103700Z
-UID:4f34b209ffcee13246b14a61083149f8@bitrix
+UID:3d12b692c3e7bd3fd2de726a09e91437@bitrix
 SUMMARY:Школа ЯМ/Геймдизайн
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SU;UNTIL=20260419;WKST=MO
@@ -2894,7 +2894,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261114T140000Z
 DTEND;VALUE=DATE-TIME:20261114T160000Z
 DTSTAMP:20261111T082400Z
-UID:2fee913e72f5d12a6278348b6be09faa@bitrix
+UID:ab16d96f9727cf8e407ef739b0b22389@bitrix
 SUMMARY:Зелёный кадр / Медведева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2906,7 +2906,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260406T040000Z
 DTEND;VALUE=DATE-TIME:20260406T060000Z
 DTSTAMP:20260406T005800Z
-UID:aa574ed3eddab1e60ab995d02984330f@bitrix
+UID:e67e844939d577ec3326116e7b9f8c98@bitrix
 SUMMARY:штурм сессия /  бронь сухов / темченко
 DESCRIPTION:
 LOCATION:
@@ -2918,7 +2918,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260501T100000Z
 DTEND;VALUE=DATE-TIME:20260501T133000Z
 DTSTAMP:20260424T015400Z
-UID:2f4e96d98f64f37f7ddc844e1285aeef@bitrix
+UID:8af02e73ec854f3da06b3247d10aadb0@bitrix
 SUMMARY:Вечер поэтического клуба Салехарда "Начать сначала". Мероприятие с 17:00 до 18:00
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2930,7 +2930,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260419T040000Z
 DTEND;VALUE=DATE-TIME:20260419T070000Z
 DTSTAMP:20260409T103800Z
-UID:fe04d9f4487ad40e0345eaa5d0b1a5f1@bitrix
+UID:7d4ac46b4ad8cee042fb7988b97556dc@bitrix
 SUMMARY:Р // Семинар по основам профилактической работы для специалистов КМФ // Шинкарёв
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2942,7 +2942,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260413T130000Z
 DTEND;VALUE=DATE-TIME:20260413T160000Z
 DTSTAMP:20260902T042700Z
-UID:1ac43f7ed8786124bcfd1d12b855205b@bitrix
+UID:e465c8e99f0f5eb099f020784a506b83@bitrix
 SUMMARY:Импров.Арктик / Скнарь
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=MO;UNTIL=20260914;WKST=MO
@@ -2955,7 +2955,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260414T140000Z
 DTEND;VALUE=DATE-TIME:20260414T170000Z
 DTSTAMP:20260504T073500Z
-UID:1505b30afad2bf39895df4a5e2bb5805@bitrix
+UID:9efd83ec25095e37e9881abbb7c49fa3@bitrix
 SUMMARY:ДНК / Милютина
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU;UNTIL=20260505;WKST=MO
@@ -2968,7 +2968,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260416T130000Z
 DTEND;VALUE=DATE-TIME:20260416T160000Z
 DTSTAMP:20260409T140900Z
-UID:3952974dbe040e1262a045e511076f23@bitrix
+UID:a13c72d7cea75cff020c6ee2c3c39519@bitrix
 SUMMARY:ШЯ Рук. проектов / Сяха Даваева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -2980,7 +2980,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260411T070000Z
 DTEND;VALUE=DATE-TIME:20260411T140000Z
 DTSTAMP:20260409T142300Z
-UID:e92c57ee2a2dfbdb09e949cd7a7e77d6@bitrix
+UID:c741cac1e2ad6d6cb59437151722ec1d@bitrix
 SUMMARY:ШЯ Граф. дизайн / Макарова
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SA;UNTIL=20260418;WKST=MO
@@ -2993,7 +2993,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260414T130000Z
 DTEND;VALUE=DATE-TIME:20260414T160000Z
 DTSTAMP:20260414T081000Z
-UID:529bceeb2fc6249d786e1408fb6ff1c9@bitrix
+UID:4f47f2e43435b8f448eb44bbf9a1dd0f@bitrix
 SUMMARY:Школа ЯМ / Руководители проектов
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3005,7 +3005,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260419T130000Z
 DTEND;VALUE=DATE-TIME:20260419T150000Z
 DTSTAMP:20260416T095400Z
-UID:5970c0f59a7bbb4cad36121c7379c8d4@bitrix
+UID:d97ec33c866f8bcf72a5e7e845007a74@bitrix
 SUMMARY:А. Скнарь запись видеовизитки
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3017,7 +3017,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260428T043000Z
 DTEND;VALUE=DATE-TIME:20260428T150000Z
 DTSTAMP:20260428T034200Z
-UID:1ef8213ec1f898dc42d845dce82d9787@bitrix
+UID:51a3761010454cf58e4a6c2efdc782f7@bitrix
 SUMMARY:Семинар-совещание для руководителей КМФ: Журналистика новых медиа, Медиастудия, Музыкальная студия, Графический дизайн, Саунд дизайн, Комедийное сообщество, Театральная студия)
 DESCRIPTION:
 LOCATION:Медиа-студия
@@ -3029,7 +3029,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260429T091500Z
 DTEND;VALUE=DATE-TIME:20260429T160000Z
 DTSTAMP:20260424T034700Z
-UID:8c3299153dda4d1507fa794f765ab6d5@bitrix
+UID:747a9f8b89c8500e5eddc2e2255b70df@bitrix
 SUMMARY:Семинар-совещание для руководителей КМФ: Журналистика новых медиа, Медиастудия, Музыкальная студия, Графический дизайн, Саунд дизайн, Комедийное сообщество, Театральная студия)
 DESCRIPTION:
 LOCATION:Медиа-студия
@@ -3041,7 +3041,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260430T090000Z
 DTEND;VALUE=DATE-TIME:20260430T100000Z
 DTSTAMP:20260429T054100Z
-UID:4f1de8dff3d235f84c025dab903f5b97@bitrix
+UID:6f3cce2c2cf396925ebc782fb5955b92@bitrix
 SUMMARY:Встреча губернатора Ямала со студентами Высшей школы экономики, программа "Госвышка" Картель /
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия
@@ -3053,7 +3053,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260504T063000Z
 DTEND;VALUE=DATE-TIME:20260504T073000Z
 DTSTAMP:20260430T081400Z
-UID:31af08b530b653a769e6e71103296a27@bitrix
+UID:7a085f609317b5f25c99377de2d20da6@bitrix
 SUMMARY:Совещание по Тавриде
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3065,7 +3065,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260504T050000Z
 DTEND;VALUE=DATE-TIME:20260504T060000Z
 DTSTAMP:20260503T062200Z
-UID:b7badfdef5c22103a5a408fb38efd72c@bitrix
+UID:28249c87c6b22295e391b0d79c8190df@bitrix
 SUMMARY:Еженедельная планёрка отдела
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3077,7 +3077,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260505T080000Z
 DTEND;VALUE=DATE-TIME:20260505T091500Z
 DTSTAMP:20260504T071800Z
-UID:a64fb24cc1b5c091c5f14e8f6ef2ad3c@bitrix
+UID:d72317da2e8723e74becdaa02e37b637@bitrix
 SUMMARY:Конференция рег.отделения Движения Первых "Поехали!"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3089,7 +3089,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260505T133000Z
 DTEND;VALUE=DATE-TIME:20260505T163000Z
 DTSTAMP:20260504T073500Z
-UID:38892fb13e61a74931aada902ff8cb99@bitrix
+UID:71231b33c5572dc4f3ff5732aed0e261@bitrix
 SUMMARY:ШЯ Рук.проектов / Сяха Даваева
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU;UNTIL=20260512;WKST=MO
@@ -3102,7 +3102,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260512T130000Z
 DTEND;VALUE=DATE-TIME:20260512T160000Z
 DTSTAMP:20261012T011700Z
-UID:d4fd255117c114c04b6ba2858c32c22f@bitrix
+UID:20a8c63ab0116e9cf20a03ed3f5fbf44@bitrix
 SUMMARY:ШЯ Рук.проектов / Сяха Даваева
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU;UNTIL=20261013;WKST=MO
@@ -3115,7 +3115,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260513T073000Z
 DTEND;VALUE=DATE-TIME:20260513T103000Z
 DTSTAMP:20260508T021700Z
-UID:a74e5abf37349831bcf934383c3bb524@bitrix
+UID:16bb5f202ae8fc47d33509392436a200@bitrix
 SUMMARY:Р // Фестиваль Медиасмена.Дети // Черенков // Мальцева [Занят]
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3127,7 +3127,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260511T070000Z
 DTEND;VALUE=DATE-TIME:20260511T160000Z
 DTSTAMP:20260508T040300Z
-UID:062d46283203e7b1846beb8d4c86628d@bitrix
+UID:54409ae3676d64da349d3d6094d2bb82@bitrix
 SUMMARY:гримёрка - Отчётный концерт "Выступление на полотнах", Песеговы
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3139,7 +3139,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260510T130000Z
 DTEND;VALUE=DATE-TIME:20260510T160000Z
 DTSTAMP:20260508T041400Z
-UID:02d4cdcddc4ae1ef23d00d3f4a41c2d3@bitrix
+UID:b9284ebc87477c522acad9fbb65cb430@bitrix
 SUMMARY:Импров.Арктик - репетиции
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3151,7 +3151,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260512T054000Z
 DTEND;VALUE=DATE-TIME:20260512T063000Z
 DTSTAMP:20260512T015100Z
-UID:ed18b8f2081492c8127a020632b99aad@bitrix
+UID:934c7985ad7b81cfd7cc90fbdb5580b8@bitrix
 SUMMARY:Р // Фестиваль Медиасмена.Дети // Черенков // Мальцева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3163,7 +3163,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260526T040000Z
 DTEND;VALUE=DATE-TIME:20260526T074500Z
 DTSTAMP:20260525T070100Z
-UID:dc9e96748e2d9ed73ee53b0f31c27f55@bitrix
+UID:626d7af0700862aa50aedd6ccf8a28f4@bitrix
 SUMMARY:Выставка Галерейный фонд / Скакун Е.А.
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3175,7 +3175,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260527T040000Z
 DTEND;VALUE=DATE-TIME:20260527T170000Z
 DTSTAMP:20260525T071100Z
-UID:f778d613b55200fc10ad7597a1ff3928@bitrix
+UID:a46c81b6a0ac5c699e5f3d74d6593693@bitrix
 SUMMARY:Выставка Галерейный фонд / Скакун
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3187,7 +3187,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260528T040000Z
 DTEND;VALUE=DATE-TIME:20260528T170000Z
 DTSTAMP:20260525T080100Z
-UID:36321584d7ca4bb5697d043ff11ea08d@bitrix
+UID:61b956709ceb4456c732e525e029e255@bitrix
 SUMMARY:Выставка Галерейный фонд / Скакун
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3199,7 +3199,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260529T040000Z
 DTEND;VALUE=DATE-TIME:20260529T170000Z
 DTSTAMP:20260525T080400Z
-UID:d50f617f2e37562bee30c7a642c875d7@bitrix
+UID:f4cf9ac4cf0c110b3ae204e76a2f4837@bitrix
 SUMMARY:Выставка Галерейный фонд / Скакун
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3211,7 +3211,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260530T040000Z
 DTEND;VALUE=DATE-TIME:20260530T170000Z
 DTSTAMP:20260525T080600Z
-UID:7231de72b478d74cabce66fbbd658649@bitrix
+UID:c62c3cbb638057ee9297036e2cedb124@bitrix
 SUMMARY:Выставка Галерейный фонд / Скакун
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3223,7 +3223,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260601T040000Z
 DTEND;VALUE=DATE-TIME:20260601T170000Z
 DTSTAMP:20260525T081000Z
-UID:165d92c6c147346bc28ed6023b072105@bitrix
+UID:4da36511897df1520e61bad67baf5195@bitrix
 SUMMARY:Выставка Галерейный фонд / Скакун
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3235,7 +3235,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260603T040000Z
 DTEND;VALUE=DATE-TIME:20260603T170000Z
 DTSTAMP:20260525T081500Z
-UID:4dc47866d107eff2cbf27ec87bb2a3ad@bitrix
+UID:70e41a4f67d3211461fe7dda5c2f7584@bitrix
 SUMMARY:Выставка Галерейный фонд / Скакун
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3247,7 +3247,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260604T040000Z
 DTEND;VALUE=DATE-TIME:20260604T170000Z
 DTSTAMP:20260525T081700Z
-UID:3def8eb61885627ae4c00e377fecbcd2@bitrix
+UID:a6606cd2e35684391d0728c2edccccdb@bitrix
 SUMMARY:Выставка Галерейный фонд / Скакун
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3259,7 +3259,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260605T040000Z
 DTEND;VALUE=DATE-TIME:20260605T170000Z
 DTSTAMP:20260525T081900Z
-UID:c85c868f3c2c427931d78f225f9df3db@bitrix
+UID:e18c48ada6b2a1c46dcfd94041c7c5c8@bitrix
 SUMMARY:Выставка Галерейный фонд / Скакун
 DESCRIPTION:
 LOCATION:
@@ -3271,7 +3271,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260606T040000Z
 DTEND;VALUE=DATE-TIME:20260606T170000Z
 DTSTAMP:20260525T082300Z
-UID:eaa80e1a4eb527fe1c5bff7f9fccd00f@bitrix
+UID:af2e8c62a7610d710b0511e6be54de00@bitrix
 SUMMARY:Выставка Галерейный фонд / Скакун
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3283,7 +3283,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260607T040000Z
 DTEND;VALUE=DATE-TIME:20260607T170000Z
 DTSTAMP:20260525T082400Z
-UID:d4bdededddefa55d0743517732984699@bitrix
+UID:e530eec8b837cf1e0103d751b7b67a90@bitrix
 SUMMARY:Выставка Галерейный фонд / Скакун
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3295,7 +3295,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260608T040000Z
 DTEND;VALUE=DATE-TIME:20260608T110000Z
 DTSTAMP:20260525T082400Z
-UID:50aa05e72a7c07db5082faed3cfed039@bitrix
+UID:44cf9a50f41c7b93b8ed4bf18d98729b@bitrix
 SUMMARY:Демонтаж выставки Галерейного фонда
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3307,7 +3307,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260513T140000Z
 DTEND;VALUE=DATE-TIME:20260513T170000Z
 DTSTAMP:20260525T082500Z
-UID:4bc8783f8b7fba75e2239e9cb0aa8526@bitrix
+UID:8144196c5918add23dad75e9d323f31e@bitrix
 SUMMARY:"Импро.Арктик" театр импровизации Регулярные занятия
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=WE;UNTIL=20260610;WKST=MO
@@ -3320,7 +3320,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260524T090000Z
 DTEND;VALUE=DATE-TIME:20260524T120000Z
 DTSTAMP:20260522T095400Z
-UID:0fe20fa254cea9ad84c90a1eefcaeba5@bitrix
+UID:17fde71f4b94da27dc69e66365af1260@bitrix
 SUMMARY:Студия "Так" мастер-класс
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3332,7 +3332,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260611T130000Z
 DTEND;VALUE=DATE-TIME:20260611T160000Z
 DTSTAMP:20260513T092700Z
-UID:64dff995f1d342359e6fbce9f3c69c79@bitrix
+UID:2853f329a9b0ab8ba46fa6ef60fcf29c@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TH;UNTIL=20260703;WKST=MO
@@ -3345,7 +3345,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260614T090000Z
 DTEND;VALUE=DATE-TIME:20260614T120000Z
 DTSTAMP:20260616T080000Z
-UID:1514413566a41f40063577ecb58aaeda@bitrix
+UID:16aecc615d9521bfea183e31c90b383b@bitrix
 SUMMARY:Студия "Так", Юлия Ластавляк
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SU;UNTIL=20260706;WKST=MO
@@ -3358,7 +3358,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260516T050000Z
 DTEND;VALUE=DATE-TIME:20260516T070000Z
 DTSTAMP:20260515T091200Z
-UID:a915637bbc51f794f704c38a1d2feebb@bitrix
+UID:12f44191cff9c3a91ed9e87388242769@bitrix
 SUMMARY:Мастер-классы по бисероплетению
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3370,7 +3370,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260517T050000Z
 DTEND;VALUE=DATE-TIME:20260517T070000Z
 DTSTAMP:20260515T091300Z
-UID:5c31d4c34f4c1fcba320fbf45ddf3685@bitrix
+UID:387da316ca06aec4ffafe0d18613036e@bitrix
 SUMMARY:Мастер-классы по бисероплетению
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3382,7 +3382,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260519T093000Z
 DTEND;VALUE=DATE-TIME:20260519T103000Z
 DTSTAMP:20260519T060600Z
-UID:cfeda391bba3906922914d1bd26608f7@bitrix
+UID:39a9a43c873bf3b364f7fa61026d364f@bitrix
 SUMMARY:Встреча по ДМ: медиа/дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3394,7 +3394,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260520T060000Z
 DTEND;VALUE=DATE-TIME:20260520T070000Z
 DTSTAMP:20260518T082200Z
-UID:c050d4a6977fb092b94f9ed1c5d10585@bitrix
+UID:2ea5e61206e9a431854382279c5142a9@bitrix
 SUMMARY:Встреча региональных кураторов
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3406,7 +3406,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260521T063000Z
 DTEND;VALUE=DATE-TIME:20260521T073000Z
 DTSTAMP:20260520T041800Z
-UID:92bf1fcaf2638e21c70624e73ca5e884@bitrix
+UID:ac88f7daea773ebfdabf35a4d1b5d7cc@bitrix
 SUMMARY:Статус распределения задач
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3418,7 +3418,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260522T090000Z
 DTEND;VALUE=DATE-TIME:20260522T103000Z
 DTSTAMP:20260521T080100Z
-UID:377744a35829b44762fa610f0c02ee07@bitrix
+UID:9bbb4e0d2aa214d2a4a18e584f0da9f2@bitrix
 SUMMARY:Съёмка постановочного эпизода для ролика про экстрим парки Ямала  для публикации в соц сетях Губернатора. съемочная АНО "Ямал-медиа"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3430,7 +3430,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260523T143000Z
 DTEND;VALUE=DATE-TIME:20260523T163000Z
 DTSTAMP:20260522T095400Z
-UID:37ec78a86efb733dfff2e15760742eed@bitrix
+UID:ce86164752c06aed88e288aaf3ff8484@bitrix
 SUMMARY:Зелёный кадр / Медведева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3442,7 +3442,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260523T073000Z
 DTEND;VALUE=DATE-TIME:20260523T134000Z
 DTSTAMP:20260522T095400Z
-UID:0e283bd20e55fb41645322c4294906a4@bitrix
+UID:d19134e13d3eddeab055d29160e9a813@bitrix
 SUMMARY:Школа ЯМ/Графический дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3454,7 +3454,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260523T134000Z
 DTEND;VALUE=DATE-TIME:20260523T143000Z
 DTSTAMP:20260522T095500Z
-UID:805220c1699fe0bda4b121d28199b886@bitrix
+UID:731768608f83b2867341af96a0a7bb8f@bitrix
 SUMMARY:Ген прогон мастер класса "Так" Юлия Ластавляк
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3466,7 +3466,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260528T074500Z
 DTEND;VALUE=DATE-TIME:20260528T090000Z
 DTSTAMP:20260825T123100Z
-UID:78a756293ae522c7a8023ae65de26073@bitrix
+UID:be0fed4a540624489cbd0d39f0e69a83@bitrix
 SUMMARY:ДНК / Милютина
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TH;UNTIL=20260903;WKST=MO
@@ -3479,7 +3479,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260610T140000Z
 DTEND;VALUE=DATE-TIME:20260610T170000Z
 DTSTAMP:20260828T011700Z
-UID:0f1a490b72a444e5a4ce17a341699f33@bitrix
+UID:03d7b4113a7d1d9a66997a35bbc72457@bitrix
 SUMMARY:"Импро.Арктик" театр импровизации Регулярные занятия
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=WE;UNTIL=20260902;WKST=MO
@@ -3492,7 +3492,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260613T140000Z
 DTEND;VALUE=DATE-TIME:20260613T160000Z
 DTSTAMP:20260525T082500Z
-UID:d7c0bb93c91866588e4d9c7e56de2b08@bitrix
+UID:3942c26e82a03db9a7e6e4a962903d35@bitrix
 SUMMARY:Зелёный кадр / Медведева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3504,7 +3504,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260614T130000Z
 DTEND;VALUE=DATE-TIME:20260614T160000Z
 DTSTAMP:20260902T043100Z
-UID:5e76fef84e153d4d72942950ffad019a@bitrix
+UID:acd778013a10646a1e35125846c29646@bitrix
 SUMMARY:Импров.Арктик - репетиции
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SU;UNTIL=20260920;WKST=MO
@@ -3517,7 +3517,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260610T100000Z
 DTEND;VALUE=DATE-TIME:20260610T113000Z
 DTSTAMP:20260609T023100Z
-UID:988ac220d280d05cf4c3ffecafe5aafe@bitrix
+UID:12503c47af5abe9eded5562220a67c0b@bitrix
 SUMMARY:Летняя смена Домейн / Песеговы
 DESCRIPTION:
 LOCATION:
@@ -3529,7 +3529,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260612T100000Z
 DTEND;VALUE=DATE-TIME:20260612T110000Z
 DTSTAMP:20260609T023200Z
-UID:77ca9b639065d415f175d70b8e885433@bitrix
+UID:2ca3a49939eb38bc8057f6e842182416@bitrix
 SUMMARY:Летняя смена Домейн / Песеговы
 DESCRIPTION:
 LOCATION:
@@ -3541,7 +3541,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260616T150000Z
 DTEND;VALUE=DATE-TIME:20260616T163000Z
 DTSTAMP:20260611T094100Z
-UID:650d5a5253b9005b07dd99e62eea2078@bitrix
+UID:b347c01792041d2a5ed02acfb245cee8@bitrix
 SUMMARY:Ф // Межведомственная конференция по вопросам воспитания детей и молодёжи // Никулина // Шуклина
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3553,7 +3553,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260620T110000Z
 DTEND;VALUE=DATE-TIME:20260620T140000Z
 DTSTAMP:20260615T072000Z
-UID:4a3d9132b06735b14f1e4c7730b51af8@bitrix
+UID:fdcf2b2fccf36c8b13167849aeee9b31@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3565,7 +3565,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260616T120000Z
 DTEND;VALUE=DATE-TIME:20260616T130000Z
 DTSTAMP:20260615T102100Z
-UID:b57857ba86a9b22af64a5cdbb86df646@bitrix
+UID:eff1e19a11e770b43b32643a03a029eb@bitrix
 SUMMARY:Песеговы, Домейн ПРО
 DESCRIPTION:
 LOCATION:
@@ -3577,7 +3577,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260619T100000Z
 DTEND;VALUE=DATE-TIME:20260619T110000Z
 DTSTAMP:20260619T013300Z
-UID:c883e247e4b521cc4ed16450839bcc32@bitrix
+UID:ffa47364434617a86c88c77c18aee118@bitrix
 SUMMARY:Застройка: Р//5 модуль ЯШКР "Развитие лидерского потенциала. Защита проектных инициатив" // Сидоренко // Дводненко
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3589,7 +3589,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260619T110000Z
 DTEND;VALUE=DATE-TIME:20260619T113000Z
 DTSTAMP:20260619T013300Z
-UID:8ea19b6870246bbe24827e3b6ed2ce1a@bitrix
+UID:07a3c0d5ddf10fd6b524704ef34f9562@bitrix
 SUMMARY:Р//5 модуль ЯШКР "Развитие лидерского потенциала. Защита проектных инициатив" // Сидоренко // Дводненко
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3601,7 +3601,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260630T140000Z
 DTEND;VALUE=DATE-TIME:20260630T160000Z
 DTSTAMP:20260624T041000Z
-UID:d79dc13bd84c6765e8b0f60b94785275@bitrix
+UID:84575c0f7eeefbece6f50f3084788c31@bitrix
 SUMMARY:Встреча клуба путешественников // Трифонова // Шуклина
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3613,7 +3613,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260626T050000Z
 DTEND;VALUE=DATE-TIME:20260626T060000Z
 DTSTAMP:20260623T042000Z
-UID:449bb5eafce7288dce487499f6549299@bitrix
+UID:13374827399fd82c78288bfd05526f7a@bitrix
 SUMMARY:Встреча с север-пресс / Ямал-медиа
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3625,7 +3625,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260630T113000Z
 DTEND;VALUE=DATE-TIME:20260630T124500Z
 DTSTAMP:20260630T012300Z
-UID:686921064dc2f10a2edb87834c6f2b1a@bitrix
+UID:fc731fce32bb27bc7e162756dc9d22b9@bitrix
 SUMMARY:Защита резидентов
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3637,7 +3637,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260712T110000Z
 DTEND;VALUE=DATE-TIME:20260712T130000Z
 DTSTAMP:20260707T041200Z
-UID:a69db30c53d2bccfe4265163e2185c63@bitrix
+UID:2cfd7dde8c76600edbbf7644247680e1@bitrix
 SUMMARY:Свет тепла: поддержка семей военнослужащих (столы и стулья - 20 штук) доска
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3649,7 +3649,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260726T060000Z
 DTEND;VALUE=DATE-TIME:20260726T080000Z
 DTSTAMP:20260630T102000Z
-UID:e364572217ab2ded7a649b4d14578145@bitrix
+UID:c8cf951618ffab26e04154e0424aab3d@bitrix
 SUMMARY:Свет тепла: поддержка семей военнослужащих (столы и стулья - 20 штук) доска
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3661,7 +3661,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260703T100000Z
 DTEND;VALUE=DATE-TIME:20260703T110000Z
 DTSTAMP:20260702T065500Z
-UID:624b7932068bf5c227819ee2e061c5d8@bitrix
+UID:0e7f76e4ebd8d80ed4a63bbccc9e7ec6@bitrix
 SUMMARY:Встреча по спец. проектам по продвижению бренда Ямала
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3673,7 +3673,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260709T130000Z
 DTEND;VALUE=DATE-TIME:20260709T160000Z
 DTSTAMP:20260708T043100Z
-UID:cb0d18328e439bd29a2aad186f137db8@bitrix
+UID:15ae2f79bdafc0af25871c01de16a842@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3685,7 +3685,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260707T130000Z
 DTEND;VALUE=DATE-TIME:20260707T150000Z
 DTSTAMP:20260707T061300Z
-UID:a4defd1673d0d46be1e42477eb7b2c95@bitrix
+UID:14598c6cb9e585c87cb43fe653233c63@bitrix
 SUMMARY:Свет тепла: поддержка семей военнослужащих (столы и стулья - 20 штук) доска
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3697,7 +3697,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260717T130000Z
 DTEND;VALUE=DATE-TIME:20260717T160000Z
 DTSTAMP:20260715T065400Z
-UID:5984fb19aa537fb849ace2404949fc60@bitrix
+UID:206c8479d4a8a190478f51f575cc94e5@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3709,7 +3709,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260719T090000Z
 DTEND;VALUE=DATE-TIME:20260719T120000Z
 DTSTAMP:20260717T024200Z
-UID:99ad2f2e84146412c537b08669922f7b@bitrix
+UID:fa25576b96e6135b787f6ae064303980@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3721,7 +3721,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260721T050000Z
 DTEND;VALUE=DATE-TIME:20260721T054500Z
 DTSTAMP:20260720T103900Z
-UID:c5a382b6be56b1871ee1f97e750befce@bitrix
+UID:1f066eda578f0008e08bb0bd586bb5b1@bitrix
 SUMMARY:Встреча с куратором арт-резиденции Лампа
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3733,7 +3733,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260725T110000Z
 DTEND;VALUE=DATE-TIME:20260725T140000Z
 DTSTAMP:20260723T062400Z
-UID:23ef49cde77ad76e48ff03e0162d68a9@bitrix
+UID:540cdb54465118ce692f19d559b81b0c@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3745,7 +3745,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260726T090000Z
 DTEND;VALUE=DATE-TIME:20260726T120000Z
 DTSTAMP:20260723T062300Z
-UID:27626b2c8a00abb7c51dcf64705c4431@bitrix
+UID:38f4467d440e617a6b472cf9c3f98e6a@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3757,7 +3757,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260804T063000Z
 DTEND;VALUE=DATE-TIME:20260804T073000Z
 DTSTAMP:20260803T063500Z
-UID:2730457e68e1595f6371fb207b6f2504@bitrix
+UID:343fcf1a7d73a637328c0650c0208e87@bitrix
 SUMMARY:Рабочее совещание регионального отделения Движения Первых с федеральным куратором Департамента регионального взаимодействия Движения Первых / Дводненко Ю / Янцер А
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3769,7 +3769,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260804T120000Z
 DTEND;VALUE=DATE-TIME:20260804T130000Z
 DTSTAMP:20260803T074200Z
-UID:8ffe64563d7ab60b648f1dbeb49565e7@bitrix
+UID:e969f6660b3b368b553cb9953022b4eb@bitrix
 SUMMARY:Рабочее совещание Темченко А.
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3781,7 +3781,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260809T090000Z
 DTEND;VALUE=DATE-TIME:20260809T120000Z
 DTSTAMP:20260806T021700Z
-UID:9a78c45a7d1a6030170dc3518603d49d@bitrix
+UID:ab06e02a4d8c3dee70ba65e2b5a25ddd@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3793,7 +3793,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260813T130000Z
 DTEND;VALUE=DATE-TIME:20260813T160000Z
 DTSTAMP:20260806T021700Z
-UID:4f30aa432a3540f62e3b81fcd60c13af@bitrix
+UID:0ba12c6db240057a43620b3ae53085b0@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3805,7 +3805,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261026T070000Z
 DTEND;VALUE=DATE-TIME:20261026T170000Z
 DTSTAMP:20261026T042100Z
-UID:9d337146d8fcff514219c17b096835cd@bitrix
+UID:b2d695304f383a481f1ac18d98f5783e@bitrix
 SUMMARY:Всероссийский методический семинар для специалистов молодёжной политики.
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3817,7 +3817,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261027T033000Z
 DTEND;VALUE=DATE-TIME:20261027T073000Z
 DTSTAMP:20261023T123700Z
-UID:65e4fb5cb1a36889cfe6084b3ddde654@bitrix
+UID:773c2e4c3169719ce327344d9436289c@bitrix
 SUMMARY:Всероссийский методический семинар для специалистов молодёжной политики.
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3829,7 +3829,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261027T090000Z
 DTEND;VALUE=DATE-TIME:20261027T163000Z
 DTSTAMP:20261023T123700Z
-UID:22853fd0c0c4c9401d8a7d813f17baae@bitrix
+UID:1edf6c567183aee194f840ffd18219dd@bitrix
 SUMMARY:Всероссийский методический семинар для специалистов молодёжной политики.
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3841,7 +3841,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261028T033000Z
 DTEND;VALUE=DATE-TIME:20261028T170000Z
 DTSTAMP:20261023T123900Z
-UID:6df2f37405e8c1e6de2b9d80b5bd5f8e@bitrix
+UID:c8a4af759f4631423a2c9abcd548e7dc@bitrix
 SUMMARY:Всероссийский методический семинар для специалистов молодёжной политики.
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3853,7 +3853,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260806T100000Z
 DTEND;VALUE=DATE-TIME:20260806T103000Z
 DTSTAMP:20260806T063700Z
-UID:d25bef2db4f458aaa90e1b453f045252@bitrix
+UID:d4481fe5df0925849e0643695b67a4fb@bitrix
 SUMMARY:Совещание Мальцева А.
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3865,7 +3865,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261001T130000Z
 DTEND;VALUE=DATE-TIME:20261001T163000Z
 DTSTAMP:20261103T073800Z
-UID:6bb7914f888c8952a32aa2a8cd9f7f91@bitrix
+UID:b3a6e793ddaa119d52ee89e50f07bffc@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TH;UNTIL=20270101;WKST=MO
@@ -3878,7 +3878,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261010T090000Z
 DTEND;VALUE=DATE-TIME:20261010T140000Z
 DTSTAMP:20261009T024500Z
-UID:3070d8a2b74625537caeef93b85cb5b8@bitrix
+UID:ea0acbfc78556c2b0a611fc1fe6aac1a@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3890,7 +3890,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261024T090000Z
 DTEND;VALUE=DATE-TIME:20261024T140000Z
 DTSTAMP:20261023T085500Z
-UID:84dbe7dc08b2263011b9ee6d05a1c3a2@bitrix
+UID:a7c3fa4c6a5e2c2aa08f2d940bf8c8bd@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3902,7 +3902,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260814T093000Z
 DTEND;VALUE=DATE-TIME:20260814T101500Z
 DTSTAMP:20260814T065800Z
-UID:55f47445aa261606b6ff8c9c853a67df@bitrix
+UID:78cb2390d88edf9513985ba33fe8f43b@bitrix
 SUMMARY:Совещание / Новожилова
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3914,7 +3914,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260817T063000Z
 DTEND;VALUE=DATE-TIME:20260817T073000Z
 DTSTAMP:20260917T081800Z
-UID:df3641c3cefea16063086b95d3894874@bitrix
+UID:aea2c41ce3ebd266da6048faf8fe3002@bitrix
 SUMMARY:Совещание по планированию рабочей недели МЦ Ямолод
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=MO;UNTIL=20261024;WKST=MO
@@ -3927,7 +3927,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260829T090000Z
 DTEND;VALUE=DATE-TIME:20260829T140000Z
 DTSTAMP:20260824T124000Z
-UID:50603e43208e94242456030cc7c7976b@bitrix
+UID:908b5266efd56c7913f5a0a156f34701@bitrix
 SUMMARY:Косы на 1 сентября - резидент Лукманова
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3939,7 +3939,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260830T090000Z
 DTEND;VALUE=DATE-TIME:20260830T140000Z
 DTSTAMP:20260828T011600Z
-UID:2672c2617ba9ac4240fb8888356cd82a@bitrix
+UID:706075948175074312b86381aa1511f6@bitrix
 SUMMARY:локоны на школьную линейку
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3951,7 +3951,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260820T130000Z
 DTEND;VALUE=DATE-TIME:20260820T160000Z
 DTSTAMP:20260818T022900Z
-UID:730f2381e9fdfc4bf741fad8332b41ac@bitrix
+UID:b68ecb6d7144002519b92a22b9d716a6@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3963,7 +3963,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260822T110000Z
 DTEND;VALUE=DATE-TIME:20260822T140000Z
 DTSTAMP:20260818T023000Z
-UID:bd71a633f8fb2f5af7a598a852987372@bitrix
+UID:794e64a42e4f6b8449fa158c02d467c2@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3975,7 +3975,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260820T063000Z
 DTEND;VALUE=DATE-TIME:20260820T073000Z
 DTSTAMP:20260819T063100Z
-UID:5ea13f47b1633aa4c9ce172605d1cc72@bitrix
+UID:5d64fd7d3a268c64a7dcd242602b664b@bitrix
 SUMMARY:Штурм "Рабочка"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3987,7 +3987,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260820T041500Z
 DTEND;VALUE=DATE-TIME:20260820T050000Z
 DTSTAMP:20260820T011400Z
-UID:de0cedc37d9265aa4232088b5d036fc6@bitrix
+UID:0caac6153c9a658841ed708a6573422f@bitrix
 SUMMARY:Обсуждение формы единого отчёта по ШЯ в течение года.
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -3999,7 +3999,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260827T130000Z
 DTEND;VALUE=DATE-TIME:20260827T150000Z
 DTSTAMP:20260824T124600Z
-UID:72a7b97ed0d78ca78b323577a42b7aa5@bitrix
+UID:09fa97c5a3243d63d105238398fa4a7b@bitrix
 SUMMARY:Импров.Арктик - встреча с участником Тавриды с Ямальской делегации
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4011,7 +4011,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260828T040000Z
 DTEND;VALUE=DATE-TIME:20260828T143000Z
 DTSTAMP:20260825T122300Z
-UID:aef6c361e389510c940c7161182904ea@bitrix
+UID:10db50f6d7e6229c6cf40b455d841aa4@bitrix
 SUMMARY:Образовательная стажировка по межведомственному взаимодействию по вопросам воспитания
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4023,7 +4023,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260903T074500Z
 DTEND;VALUE=DATE-TIME:20260903T090000Z
 DTSTAMP:20261030T091600Z
-UID:50acd30204747db6e59748b8182aa3e2@bitrix
+UID:b7d29db147209ef7a79cad9e08fca726@bitrix
 SUMMARY:ДНК / Милютина
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TH;UNTIL=20261224;WKST=MO
@@ -4036,7 +4036,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260904T030000Z
 DTEND;VALUE=DATE-TIME:20260904T170000Z
 DTSTAMP:20260828T033900Z
-UID:104ff6ecb3f3901425e11d92d3f9805b@bitrix
+UID:70b8099954554a5b62ad7b42cdaf71a5@bitrix
 SUMMARY:Финал военно-тактических соревнований «Путь ВОИНа»
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4048,7 +4048,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260910T070000Z
 DTEND;VALUE=DATE-TIME:20260910T150000Z
 DTSTAMP:20260910T032500Z
-UID:264591d2f6d7c34bcb1a3dd0a2011548@bitrix
+UID:a0ca5c3988af434dda2ec8a1c642a6c2@bitrix
 SUMMARY:День финансиста / Департамент экономики
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4060,7 +4060,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260911T030000Z
 DTEND;VALUE=DATE-TIME:20260911T170000Z
 DTSTAMP:20260910T032400Z
-UID:18bf98ff841ff01a04f65773b7773a57@bitrix
+UID:24d0179ad6924a8623096158a0335aa3@bitrix
 SUMMARY:День финансиста / Департамент экономики
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4072,7 +4072,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260912T030000Z
 DTEND;VALUE=DATE-TIME:20260912T170000Z
 DTSTAMP:20260828T034500Z
-UID:da9c44020e8bc6ce8d8e0413fc7e51ff@bitrix
+UID:6a35bb32fca1c500bae57322a4fd4034@bitrix
 SUMMARY:Финал военно-тактических соревнований «Путь ВОИНа»
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4084,7 +4084,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260829T050000Z
 DTEND;VALUE=DATE-TIME:20260829T064500Z
 DTSTAMP:20260828T033900Z
-UID:68b4c41010c0fdadbd5d2dceeb327a0a@bitrix
+UID:b071a2cf43f2f9b120127212c5dddc82@bitrix
 SUMMARY:Мастер-классы для детей к 1 сентября
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4096,7 +4096,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260905T030000Z
 DTEND;VALUE=DATE-TIME:20260905T170000Z
 DTSTAMP:20260828T034000Z
-UID:23b97e7b47e5e720cf81d2a585068e54@bitrix
+UID:24c6b9bb8320de7cbf4d49dc38dc6b62@bitrix
 SUMMARY:Финал военно-тактических соревнований «Путь ВОИНа»
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4108,7 +4108,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260901T130000Z
 DTEND;VALUE=DATE-TIME:20260901T170000Z
 DTSTAMP:20260902T041500Z
-UID:8e659838b9fec8e1c44cb24f63f22a68@bitrix
+UID:c01aac9891432df6b8ba2d2465008d65@bitrix
 SUMMARY:ДНК / Ольга Милютина
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU;UNTIL=20260915;WKST=MO
@@ -4121,7 +4121,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260915T140000Z
 DTEND;VALUE=DATE-TIME:20260915T160000Z
 DTSTAMP:20260904T063500Z
-UID:94ea2a411bd224faa57f77577993e63b@bitrix
+UID:460c341616425274f79ac11e5dbb3e58@bitrix
 SUMMARY:Мастер-класс по вокалу / Ольга Милютина
 DESCRIPTION:
 LOCATION:Арт-резидениция «Студия звукозаписи»
@@ -4133,7 +4133,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260926T060000Z
 DTEND;VALUE=DATE-TIME:20260926T100000Z
 DTSTAMP:20260828T043700Z
-UID:ad0f3e041a6175e5f6db795e172b432c@bitrix
+UID:45995c3cbde01736c7a1d85c14f18ee9@bitrix
 SUMMARY:Мастер-класс по вокалу
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4145,7 +4145,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260916T140000Z
 DTEND;VALUE=DATE-TIME:20260916T160000Z
 DTSTAMP:20260907T035500Z
-UID:99781ec2c1b7ffe5412845ff5b06e452@bitrix
+UID:7b4ce2de8b0d1431ddac80f7003a0af6@bitrix
 SUMMARY:Зелёный кадр / Медведева Елена
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4157,7 +4157,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260923T140000Z
 DTEND;VALUE=DATE-TIME:20260923T160000Z
 DTSTAMP:20261103T012500Z
-UID:1d5a968cb0adc141312e751931b11b77@bitrix
+UID:b0256d0e16c7b29870500ffc30b012cd@bitrix
 SUMMARY:Зеленый кадр / Медведева
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=WE;UNTIL=20261104;WKST=MO
@@ -4170,7 +4170,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261016T140000Z
 DTEND;VALUE=DATE-TIME:20261016T160000Z
 DTSTAMP:20260908T072500Z
-UID:0a17989b5ab33fea41d2c4ec2100c5fe@bitrix
+UID:53e9be19d9a7d9ad37cc340d4be088d3@bitrix
 SUMMARY:Презентация книги
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4182,7 +4182,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260927T050000Z
 DTEND;VALUE=DATE-TIME:20260927T170000Z
 DTSTAMP:20260909T104500Z
-UID:4eeecec3f621d265b137c1da7916bb38@bitrix
+UID:369c97f90a3a64450c1542275202280f@bitrix
 SUMMARY:Ночь в Школе Ямолод
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4194,7 +4194,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260914T100000Z
 DTEND;VALUE=DATE-TIME:20260914T110000Z
 DTSTAMP:20260914T070000Z
-UID:03b49bd64a7f9f26a9a21e298f0f6ebb@bitrix
+UID:a8d79067fe8f3a94acc019c01499110e@bitrix
 SUMMARY:Совещание отдела проектного сопровождения
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4206,7 +4206,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260926T110000Z
 DTEND;VALUE=DATE-TIME:20260926T140000Z
 DTSTAMP:20260917T033200Z
-UID:48b4f86f244c25300abee173236a7ebb@bitrix
+UID:7a8271cf4a0d63be7c3d43ed094aba47@bitrix
 SUMMARY:Мк у Элеоноры Вашкевич
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4218,7 +4218,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260921T063000Z
 DTEND;VALUE=DATE-TIME:20260921T073000Z
 DTSTAMP:20260918T083300Z
-UID:85e7d28dd20779cc513e7dcf45b0c648@bitrix
+UID:0803cc47ef5e04c3858f03858115d91b@bitrix
 SUMMARY:Совещание по планированию рабочей недели
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4230,7 +4230,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260918T090000Z
 DTEND;VALUE=DATE-TIME:20260918T180000Z
 DTSTAMP:20260917T085200Z
-UID:0e61ee318f71a54fae99509538e34e4e@bitrix
+UID:d39b1000f84100a6359b00eba13198be@bitrix
 SUMMARY:Региональная программа Международного фестиваля молодёжи - 2026
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4242,7 +4242,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260919T110000Z
 DTEND;VALUE=DATE-TIME:20260919T130000Z
 DTSTAMP:20260917T085200Z
-UID:47d8c906b958dedfed6c574e76562968@bitrix
+UID:7d28a16feb3fa2f519e5bc9dc41fdfb2@bitrix
 SUMMARY:Региональная программа Международного фестиваля молодёжи - 2026
 DESCRIPTION:
 RRULE:FREQ=DAILY;INTERVAL=1;UNTIL=20260921;WKST=MO
@@ -4255,7 +4255,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260921T130000Z
 DTEND;VALUE=DATE-TIME:20260921T170000Z
 DTSTAMP:20260917T082500Z
-UID:05301ba37650f5f1a98d6aeac07c4d99@bitrix
+UID:2abb361eb7ed891dcc56c600da898ee6@bitrix
 SUMMARY:Региональная программа Международного фестиваля молодёжи - 2026
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4267,7 +4267,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260922T040000Z
 DTEND;VALUE=DATE-TIME:20260922T170000Z
 DTSTAMP:20260917T085300Z
-UID:7aee0e563d402bff2355e004d050dc99@bitrix
+UID:a836dd62759f6896cf8ba869a8b25b0a@bitrix
 SUMMARY:Региональная программа Международного фестиваля молодёжи - 2026
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4279,7 +4279,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261001T033000Z
 DTEND;VALUE=DATE-TIME:20261001T123000Z
 DTSTAMP:20260922T004700Z
-UID:5aa79bb20aa7dd67fa75eb574040996c@bitrix
+UID:268b6c3a700394d1c4345896e7fe41c9@bitrix
 SUMMARY:«Обучение наставников и стажёров»
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4291,7 +4291,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260928T130000Z
 DTEND;VALUE=DATE-TIME:20260928T150000Z
 DTSTAMP:20261207T062300Z
-UID:cadb908ca840e208edb3f9fe3781e7df@bitrix
+UID:93232b84710e9707c313d1823ecd2ed4@bitrix
 SUMMARY:Граф-дизайн 1 год 2 группа (занятия ШЯ)
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=MO,FR;UNTIL=20261207;WKST=MO
@@ -4304,7 +4304,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260923T120000Z
 DTEND;VALUE=DATE-TIME:20260923T123000Z
 DTSTAMP:20260923T074500Z
-UID:14ece184aa84a1ee2b3b32b72f3c5b51@bitrix
+UID:2702b93d9695a96a9aabc2eef046e3c8@bitrix
 SUMMARY:Встреча по завтройке
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4316,7 +4316,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260929T060000Z
 DTEND;VALUE=DATE-TIME:20260929T074500Z
 DTSTAMP:20261119T030100Z
-UID:635aae4a6f5c8c968247664cbbda503b@bitrix
+UID:c1b398894740ed234b98e36b0a353181@bitrix
 SUMMARY:Граф-дизайн 1 год 1 группа (занятия ШЯ)
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU,TH;UNTIL=20261119;WKST=MO
@@ -4329,7 +4329,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260930T103000Z
 DTEND;VALUE=DATE-TIME:20260930T123000Z
 DTSTAMP:20260925T015600Z
-UID:8fba63240e66b3d7076ef05b5fcc0ba6@bitrix
+UID:165fbbd9f689c95bcd2a4a90e9a87f46@bitrix
 SUMMARY:ИЗО
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=WE,FR;UNTIL=20261021;WKST=MO
@@ -4342,7 +4342,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261021T103000Z
 DTEND;VALUE=DATE-TIME:20261021T123000Z
 DTSTAMP:20261009T032200Z
-UID:1dcba35c9aee2ce0be1bf2492ccd1433@bitrix
+UID:aff819a5f19afd287ded0ee40917c617@bitrix
 SUMMARY:ИЗО
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=FR,WE;UNTIL=20261023;WKST=MO
@@ -4355,7 +4355,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260929T120000Z
 DTEND;VALUE=DATE-TIME:20260929T133000Z
 DTSTAMP:20260925T131400Z
-UID:ca81d934d3371cdf3bff287be04e61bc@bitrix
+UID:cf71e5cd49adcb4ffe96f8c4f5f5098c@bitrix
 SUMMARY:Встреча региональных кураторов ОМЦ
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4367,7 +4367,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20260929T103000Z
 DTEND;VALUE=DATE-TIME:20260929T120000Z
 DTSTAMP:20260925T131400Z
-UID:af7ab282788aee574c6e57987445101c@bitrix
+UID:94fb8f6f5560d4e5afecf23d95fd13d8@bitrix
 SUMMARY:граф- дизайн 2 год (занятия ШЯ)
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4379,7 +4379,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261003T130000Z
 DTEND;VALUE=DATE-TIME:20261003T170000Z
 DTSTAMP:20260930T085900Z
-UID:2989ec301626d99a55f3e1171813ff4e@bitrix
+UID:e2ccbf83c8bee02ca25858994506b00b@bitrix
 SUMMARY:Резидент Анна Ноздрина
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4391,7 +4391,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261003T060000Z
 DTEND;VALUE=DATE-TIME:20261003T063000Z
 DTSTAMP:20260930T023200Z
-UID:851f733392cd701e4ce550c226631f1d@bitrix
+UID:06bc503a4d825872502d6d12e2ecbde9@bitrix
 SUMMARY:Ф // Стратегическая сессия для ответственных за реализацию основных профессиональных образовательных программ по направлению «Организация работы с молодежью»// Мамонтова/Терентьева
 DESCRIPTION:
 RRULE:FREQ=DAILY;INTERVAL=1;UNTIL=20261005;WKST=MO
@@ -4404,7 +4404,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261003T090000Z
 DTEND;VALUE=DATE-TIME:20261003T100000Z
 DTSTAMP:20260930T090100Z
-UID:b58bfc36694332e15462b2cc28a1c9e8@bitrix
+UID:fc1af5314dfe14414bf1edabcb803673@bitrix
 SUMMARY:Воспитательный час (Занятия ШЯ) Таня
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4416,7 +4416,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261002T050000Z
 DTEND;VALUE=DATE-TIME:20261002T070000Z
 DTSTAMP:20261002T005700Z
-UID:335dd495d8bd1dca1d841672327877c4@bitrix
+UID:cf0ccbb6f6a318de7df4b48206bf4e78@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4428,7 +4428,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261019T041500Z
 DTEND;VALUE=DATE-TIME:20261019T043500Z
 DTSTAMP:20261002T085000Z
-UID:6ca8ae19a6f7e6800e80a47f1a7aa683@bitrix
+UID:1d0610687d2b65fbdc512392cec7a9a2@bitrix
 SUMMARY:Встреча учреждения МЦ Ямолод
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4440,7 +4440,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261021T040000Z
 DTEND;VALUE=DATE-TIME:20261021T103000Z
 DTSTAMP:20261020T060400Z
-UID:660ee454950c6fa5532cb2746a17b298@bitrix
+UID:08af29e329a341f870dd747171abd7d7@bitrix
 SUMMARY:Образовательный семинар по инструментам разработки образовательных и воспитательных программ «Школы Ямолод»
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4452,7 +4452,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261005T090000Z
 DTEND;VALUE=DATE-TIME:20261005T110000Z
 DTSTAMP:20261005T054600Z
-UID:91b79f644a91f17113c60eb7331e6b5a@bitrix
+UID:ffd86ddb3ce749ed1aa09c260f00675b@bitrix
 SUMMARY:Штурм
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4464,7 +4464,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261007T063000Z
 DTEND;VALUE=DATE-TIME:20261007T073000Z
 DTSTAMP:20261007T021100Z
-UID:8010739ca50ea5388cb95b1dd2be8fc8@bitrix
+UID:d070f7b0359fccd4dab284a6db86c7a2@bitrix
 SUMMARY:совещание
 DESCRIPTION:
 LOCATION:
@@ -4476,7 +4476,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261021T103000Z
 DTEND;VALUE=DATE-TIME:20261021T130000Z
 DTSTAMP:20261020T060500Z
-UID:207a09b3fd8ef329d62c8a174315b14f@bitrix
+UID:1336b0450f55d507169626771d101444@bitrix
 SUMMARY:Образовательный семинар по инструментам разработки образовательных и воспитательных программ «Школы Ямолод»
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4488,7 +4488,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261008T140000Z
 DTEND;VALUE=DATE-TIME:20261008T160000Z
 DTSTAMP:20261008T093800Z
-UID:0d00dda5e15d647d4d7be567d0d82358@bitrix
+UID:6dfc19215ed911975a7069c9a2874e25@bitrix
 SUMMARY:Организация событий ( Занятия ШЯ)
 DESCRIPTION:
 LOCATION:
@@ -4500,7 +4500,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261031T033000Z
 DTEND;VALUE=DATE-TIME:20261031T090000Z
 DTSTAMP:20261009T021700Z
-UID:9c6af27c116bb6ad96e007d5010f5653@bitrix
+UID:946134cf0b173dce41b040e1183cad3e@bitrix
 SUMMARY:Окружной форум "Родители. Перезагрузка"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4512,7 +4512,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261223T060000Z
 DTEND;VALUE=DATE-TIME:20261223T110000Z
 DTSTAMP:20261009T023600Z
-UID:014dd37610e6d7a8c7277c22325f585c@bitrix
+UID:0f7307751239ee169e49dc1c8b19c2a9@bitrix
 SUMMARY:Финал КВН. Школа Ямолод
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4524,7 +4524,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261223T140000Z
 DTEND;VALUE=DATE-TIME:20261223T160000Z
 DTSTAMP:20261203T065800Z
-UID:35c94cef94bb1f777c466111b7f3e8ea@bitrix
+UID:21c0cde1e2544d743fd86a24cdce7645@bitrix
 SUMMARY:Зеленый кадр / Медведева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4536,7 +4536,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261223T103000Z
 DTEND;VALUE=DATE-TIME:20261223T123000Z
 DTSTAMP:20261203T070000Z
-UID:3b5cb164408378b7d7bacc5c41b8f34a@bitrix
+UID:c2763d1ec9a084e13c28325b3b459e0d@bitrix
 SUMMARY:ИЗО
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=FR,WE;UNTIL=20270602;WKST=MO
@@ -4549,7 +4549,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261017T110000Z
 DTEND;VALUE=DATE-TIME:20261017T160000Z
 DTSTAMP:20261009T024500Z
-UID:d610746e91b75040db6510672bb9a0ff@bitrix
+UID:5fad790e0d1b7dbb6a82d264a5e0ce83@bitrix
 SUMMARY:Студия "Так" Юлия Ластавляк
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4561,7 +4561,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261031T130000Z
 DTEND;VALUE=DATE-TIME:20261031T180000Z
 DTSTAMP:20261009T024900Z
-UID:9078cc1d37ed4e610b5798d4ebdea6cc@bitrix
+UID:219d88898473a7bb0a4f9ebc2581fb79@bitrix
 SUMMARY:Студия "Так"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4573,7 +4573,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261023T060000Z
 DTEND;VALUE=DATE-TIME:20261023T080000Z
 DTSTAMP:20261203T065900Z
-UID:400c4b7f082720650df376d72d1f58c0@bitrix
+UID:de996b408bb034e206f1db25bdbc735d@bitrix
 SUMMARY:ИЗО Занятия ШЯ
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=FR;UNTIL=20380102;WKST=MO
@@ -4586,7 +4586,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261023T103000Z
 DTEND;VALUE=DATE-TIME:20261023T123000Z
 DTSTAMP:20261120T074900Z
-UID:0e4702f6f7dd2f7da8f6bb520dad7aa6@bitrix
+UID:d7882c4fbcd42bf640c80ffcc52e09f6@bitrix
 SUMMARY:ИЗО
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=WE,FR;UNTIL=20261209;WKST=MO
@@ -4599,7 +4599,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261014T060000Z
 DTEND;VALUE=DATE-TIME:20261014T080000Z
 DTSTAMP:20261012T012000Z
-UID:ee654505661cf18365114932dc55e8d2@bitrix
+UID:1b4396bce6f3de0bc72d079d54015f54@bitrix
 SUMMARY:ИЗО (Занятия ШЯ )
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4611,7 +4611,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20110221T140000Z
 DTEND;VALUE=DATE-TIME:20110221T160000Z
 DTSTAMP:20261012T012200Z
-UID:2a35f21f53b565049ace2e6dae43c449@bitrix
+UID:b425434327456996459249382f75402a@bitrix
 SUMMARY:Сервис и туризм ( Занятия ШЯ )
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4623,7 +4623,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261014T140000Z
 DTEND;VALUE=DATE-TIME:20261014T160000Z
 DTSTAMP:20261012T012900Z
-UID:ab66bd37a18a1ee2c9e3be8b68d99418@bitrix
+UID:f348463e2475586abd3adeb4729bea3a@bitrix
 SUMMARY:Сервис и туризм (Занятия ШЯ)
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4635,7 +4635,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261016T060000Z
 DTEND;VALUE=DATE-TIME:20261016T080000Z
 DTSTAMP:20261203T063400Z
-UID:f152bef5484abd153adbd39b8fe53e93@bitrix
+UID:5cab3dcab8949fdaef80b35ef352bb9b@bitrix
 SUMMARY:ИЗО (Занятия ШЯ)
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=FR;UNTIL=20380102;WKST=MO
@@ -4648,7 +4648,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261017T080000Z
 DTEND;VALUE=DATE-TIME:20261017T090000Z
 DTSTAMP:20261013T021800Z
-UID:332ace54731a8353bc28e7792a399e5a@bitrix
+UID:63fa9e03dd9ef4cf359c9ee1713b2919@bitrix
 SUMMARY:Сервис и туризм (Воспит.час)
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4660,7 +4660,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261012T090000Z
 DTEND;VALUE=DATE-TIME:20261012T120000Z
 DTSTAMP:20261012T020400Z
-UID:6dad749aef753aba4a7e7e144db611e4@bitrix
+UID:2c23d070e1fde3e2091d60f87bf58055@bitrix
 SUMMARY:Р // Курс погружения в профессию
 DESCRIPTION:
 LOCATION:
@@ -4672,7 +4672,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261013T123000Z
 DTEND;VALUE=DATE-TIME:20261013T140000Z
 DTSTAMP:20261012T061900Z
-UID:d3f58886afc0fa8865c77e70039baa0c@bitrix
+UID:afb15be9869766eadc70ada52aea01fe@bitrix
 SUMMARY:Руководители проектов 2 год (Занятия ШЯ)
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4684,7 +4684,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261013T043000Z
 DTEND;VALUE=DATE-TIME:20261013T050000Z
 DTSTAMP:20261012T062200Z
-UID:ccafb0a840e052ac824fc57bb9c3fa48@bitrix
+UID:a86ef61ab4c85e93a997058a0e6c1d16@bitrix
 SUMMARY:собрание ШЯ
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4696,7 +4696,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261201T040000Z
 DTEND;VALUE=DATE-TIME:20261201T163000Z
 DTSTAMP:20261120T074300Z
-UID:e37dd951e8e2f5ff862b51727edd08fc@bitrix
+UID:5ac55fc9a3042f837a4f97758b4d130e@bitrix
 SUMMARY:Проект "Высшая школа управления в сфере культуры"
 DESCRIPTION:
 RRULE:FREQ=DAILY;INTERVAL=1;UNTIL=20261202;WKST=MO
@@ -4709,7 +4709,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261202T040000Z
 DTEND;VALUE=DATE-TIME:20261202T163000Z
 DTSTAMP:20261015T021200Z
-UID:5db0512d067e479e03a7ae3b088813d9@bitrix
+UID:31535a481c6c7976554bf4081eed31a5@bitrix
 SUMMARY:Проект "Высшая школа управления в сфере культуры"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4721,7 +4721,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261031T090000Z
 DTEND;VALUE=DATE-TIME:20261031T130000Z
 DTSTAMP:20261015T013600Z
-UID:709afad8cd8c131155c66ade48691a5d@bitrix
+UID:8fc6a8a769d5d0e55047dcdb1d99e03f@bitrix
 SUMMARY:Свет тепла
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4733,7 +4733,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261111T140000Z
 DTEND;VALUE=DATE-TIME:20261111T160000Z
 DTSTAMP:20261103T012500Z
-UID:8022ca4255e276f4cedaca7a674e1b49@bitrix
+UID:111dc76aa5e6b571383d29e88c1cb7c9@bitrix
 SUMMARY:Зеленый кадр / Медведева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Коворкинг»
@@ -4745,7 +4745,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261125T140000Z
 DTEND;VALUE=DATE-TIME:20261125T160000Z
 DTSTAMP:20261103T012500Z
-UID:70e90ecc743e219c94463d2666842790@bitrix
+UID:48a30eef8134b4a0a8aead09eedfe962@bitrix
 SUMMARY:Зеленый кадр / Медведева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Коворкинг»
@@ -4757,7 +4757,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261125T140000Z
 DTEND;VALUE=DATE-TIME:20261125T170000Z
 DTSTAMP:20261015T014300Z
-UID:e154fce0849db4428837936a5717c580@bitrix
+UID:4380c98d6b4f182b3440a0355ffc85fc@bitrix
 SUMMARY:Свет тепла
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4769,7 +4769,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261212T090000Z
 DTEND;VALUE=DATE-TIME:20261212T140000Z
 DTSTAMP:20261119T064800Z
-UID:b5c25784f74d8ce39bb83c2b101538c0@bitrix
+UID:e3998583c767933f0803f3cd02ccca51@bitrix
 SUMMARY:Студия так
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4781,7 +4781,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261021T140000Z
 DTEND;VALUE=DATE-TIME:20261021T153000Z
 DTSTAMP:20261015T035900Z
-UID:ee918bf118fae78a52b93510587861ec@bitrix
+UID:0f2fd05164dfe065c2bcfce33022205c@bitrix
 SUMMARY:Сервис и туризм (Занятия ШЯ)
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4793,7 +4793,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261215T050000Z
 DTEND;VALUE=DATE-TIME:20261215T120000Z
 DTSTAMP:20261208T071500Z
-UID:d21c1f5939d1ca5497f9d32c5aa45996@bitrix
+UID:b70ec59320c3342a085f6517d1a33e4d@bitrix
 SUMMARY:Губернаторская ёлка
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4805,7 +4805,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261019T103000Z
 DTEND;VALUE=DATE-TIME:20261019T130000Z
 DTSTAMP:20261016T013700Z
-UID:abb8fe662d7736d00e3dff5be40301d9@bitrix
+UID:045104cf66281dfea24ab994fdc2dcca@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4817,7 +4817,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261020T043000Z
 DTEND;VALUE=DATE-TIME:20261020T050000Z
 DTSTAMP:20261203T063300Z
-UID:e327404a4ddaf0015c6d9b6f0f1dcaa8@bitrix
+UID:aab17320d66452216ba69f425a29ebd7@bitrix
 SUMMARY:Совещание ШЯ
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU;UNTIL=20380102;WKST=MO
@@ -4830,7 +4830,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261022T103000Z
 DTEND;VALUE=DATE-TIME:20261022T123000Z
 DTSTAMP:20261016T021500Z
-UID:2e48460a0c40a0d3ae5cc9cccda59c05@bitrix
+UID:b6a64f1bb8fd1c41725f9c66e5cc020d@bitrix
 SUMMARY:Изо  (занятия ШЯ)
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4842,7 +4842,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261024T050000Z
 DTEND;VALUE=DATE-TIME:20261024T070000Z
 DTSTAMP:20261016T022100Z
-UID:6233361cfd622e3250abcba47dab732f@bitrix
+UID:185a0bdd0f4cf492cefe1e02d913cf25@bitrix
 SUMMARY:Организация сробытитий
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4854,7 +4854,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261024T080000Z
 DTEND;VALUE=DATE-TIME:20261024T090000Z
 DTSTAMP:20261016T022200Z
-UID:c80b3e63d030cf1b424d0f6b0dfb2d5a@bitrix
+UID:b844b56693716e52f4bbec6914744972@bitrix
 SUMMARY:Сервис и туризм
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4866,7 +4866,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261020T140000Z
 DTEND;VALUE=DATE-TIME:20261020T170000Z
 DTSTAMP:20261103T062600Z
-UID:64db5d99b7125570071f5be003a3b3f4@bitrix
+UID:39d0d43f33e753bd4e0a78b960cf7d46@bitrix
 SUMMARY:ДНК
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU;UNTIL=20261103;WKST=MO
@@ -4879,7 +4879,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261023T150500Z
 DTEND;VALUE=DATE-TIME:20261023T170500Z
 DTSTAMP:20261021T094200Z
-UID:7ed59e6eb90b446fee9c5995d4c7a950@bitrix
+UID:810811677c52932220297a1158c50bf3@bitrix
 SUMMARY:МК от резидента Елены Медведевой
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4891,7 +4891,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261123T103000Z
 DTEND;VALUE=DATE-TIME:20261123T123000Z
 DTSTAMP:20261105T070400Z
-UID:709b61c31b1221e56c5003cc70d61cef@bitrix
+UID:b364d82922a22743397775cf5112c5c1@bitrix
 SUMMARY:Гейм-дизайн 1 год 2 группа
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4903,7 +4903,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261125T060000Z
 DTEND;VALUE=DATE-TIME:20261125T080000Z
 DTSTAMP:20261019T064400Z
-UID:616cf46724a01d320e20e5b2a9de5bc6@bitrix
+UID:141f317be55c9305e7c2a1eaacd2e222@bitrix
 SUMMARY:Изобразительное искусство
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4915,7 +4915,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261209T060000Z
 DTEND;VALUE=DATE-TIME:20261209T080000Z
 DTSTAMP:20261120T082900Z
-UID:408068ebecd76d50ddf0a3f0e3f79d05@bitrix
+UID:da4d5ce95560b7645b5d45b9dfbc4f33@bitrix
 SUMMARY:ИЗО
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4927,7 +4927,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261209T140000Z
 DTEND;VALUE=DATE-TIME:20261209T160000Z
 DTSTAMP:20261120T090000Z
-UID:e68b007eb0a7812e575e2e5468ce8f67@bitrix
+UID:774c73ba852b246c348e311dee80773e@bitrix
 SUMMARY:Зеленый кадр / Медведева
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4939,7 +4939,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261212T080000Z
 DTEND;VALUE=DATE-TIME:20261212T090000Z
 DTSTAMP:20261203T063400Z
-UID:18bf4873f27f3e89094882727685dbdf@bitrix
+UID:3a6015f042d78ddafef3a651a8e514ce@bitrix
 SUMMARY:Сервис и туризм
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=SA;UNTIL=20380102;WKST=MO
@@ -4952,7 +4952,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261102T041500Z
 DTEND;VALUE=DATE-TIME:20261102T043500Z
 DTSTAMP:20261021T014300Z
-UID:a225eda3a5c4a960bdde80ac48bebcc1@bitrix
+UID:6a7e57650b890c4583976515401cda2d@bitrix
 SUMMARY:Встреча учреждения МЦ Ямолод
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4964,7 +4964,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261029T090000Z
 DTEND;VALUE=DATE-TIME:20261029T130000Z
 DTSTAMP:20261026T011600Z
-UID:470a5c5219fd2d29e604f06c5defbba6@bitrix
+UID:7c0c3ca92392c7384f1b258e79e66274@bitrix
 SUMMARY:Каникулярная смена Школа Ямолод
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4976,7 +4976,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261030T090000Z
 DTEND;VALUE=DATE-TIME:20261030T140000Z
 DTSTAMP:20261026T011800Z
-UID:86b1569d4b3112aee066e001497f082b@bitrix
+UID:5d88803add83af8e753fcc59e6a2ab29@bitrix
 SUMMARY:Каникулярная смена Школа Ямолод
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -4988,7 +4988,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261104T060000Z
 DTEND;VALUE=DATE-TIME:20261104T080000Z
 DTSTAMP:20261028T075600Z
-UID:cf85af0851e6557cf69689ae5a9cb452@bitrix
+UID:33141724f4d1849cf53fc7519a57f586@bitrix
 SUMMARY:ИЗО
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5000,7 +5000,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261103T090000Z
 DTEND;VALUE=DATE-TIME:20261103T130000Z
 DTSTAMP:20261029T024300Z
-UID:354bde0567ebd1773f446343d199676f@bitrix
+UID:f7e48591fa7bf229d121ec87a2903b54@bitrix
 SUMMARY:Грантовый конкурс на реализацию бизнес-проектов участников специальной военной операции
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5012,7 +5012,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261116T050000Z
 DTEND;VALUE=DATE-TIME:20261116T070000Z
 DTSTAMP:20261029T032700Z
-UID:a361d5153afe1a8c97a3b2bea4c02ad1@bitrix
+UID:cba30a18a490442f9759baa24379c653@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5024,7 +5024,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261116T103000Z
 DTEND;VALUE=DATE-TIME:20261116T123000Z
 DTSTAMP:20261029T032800Z
-UID:12b52929db3fb04df885071f795696ce@bitrix
+UID:1856258ec31383364700e12365760e0f@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5036,7 +5036,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261102T050000Z
 DTEND;VALUE=DATE-TIME:20261102T070000Z
 DTSTAMP:20261029T033800Z
-UID:0c2cfcbead3184879b889f2d30cbb49a@bitrix
+UID:15b7aac321d2f1f6e9ce5c78ae6b5b26@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5048,7 +5048,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261102T103000Z
 DTEND;VALUE=DATE-TIME:20261102T123000Z
 DTSTAMP:20261029T033900Z
-UID:be71b9e617e38ec4a9e34740670e9594@bitrix
+UID:6ccad5ae2c8d5bafcc000caaaa8d7713@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5060,7 +5060,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261102T130000Z
 DTEND;VALUE=DATE-TIME:20261102T150000Z
 DTSTAMP:20261029T033900Z
-UID:51162c416c00af4bd75aac3e5c5d5696@bitrix
+UID:015d5986cf3a41c34d581d2d33d8dc13@bitrix
 SUMMARY:Граф-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5072,7 +5072,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261103T060000Z
 DTEND;VALUE=DATE-TIME:20261103T073000Z
 DTSTAMP:20261029T034200Z
-UID:b579ce8a1d407f61eb5bf333d146fe4b@bitrix
+UID:0aa8556d1b1aa1db38700721e286b470@bitrix
 SUMMARY:Граф-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5084,7 +5084,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261109T100000Z
 DTEND;VALUE=DATE-TIME:20261109T123000Z
 DTSTAMP:20261030T014400Z
-UID:fa8f59db327b4a27c44d7278c48eed83@bitrix
+UID:825663e083598d0475199921a66b9fac@bitrix
 SUMMARY:Съёмка подкаста с волонтерами-медиками от Ямал-Медиа
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5096,7 +5096,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261224T074500Z
 DTEND;VALUE=DATE-TIME:20261224T090000Z
 DTSTAMP:20261203T063400Z
-UID:9020520614e129f80c5573c887f6d531@bitrix
+UID:8b9c536d2b78aa85c23ac58a2f249479@bitrix
 SUMMARY:ДНК / Милютина
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TH;UNTIL=20270101;WKST=MO
@@ -5109,7 +5109,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261101T100000Z
 DTEND;VALUE=DATE-TIME:20261101T113000Z
 DTSTAMP:20261101T060100Z
-UID:3b01bf8c5fcd36aceb93ee2bb3c35586@bitrix
+UID:97fa5e2dc053dad0150f5d7f5ff6ad76@bitrix
 SUMMARY:Хореография (хип-хоп)
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5121,7 +5121,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261104T080000Z
 DTEND;VALUE=DATE-TIME:20261104T100000Z
 DTSTAMP:20261102T041100Z
-UID:cde5514bed1245550ba08e5221ee3ad8@bitrix
+UID:a4302517e01a69982f8c01623e1b7248@bitrix
 SUMMARY:Граф. дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5133,7 +5133,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261111T060000Z
 DTEND;VALUE=DATE-TIME:20261111T080000Z
 DTSTAMP:20261103T023800Z
-UID:7e6e63eb882825d18c7fe2419b5d835b@bitrix
+UID:acdb70fe8c0cc9ad3d19452c0ff9fbd6@bitrix
 SUMMARY:ИЗО
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5145,7 +5145,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261114T050000Z
 DTEND;VALUE=DATE-TIME:20261114T070000Z
 DTSTAMP:20261102T041800Z
-UID:e8d4c6da9b7c4c1a52f7226abacca213@bitrix
+UID:93ab37dd2d90f74fd847357e4730f494@bitrix
 SUMMARY:Организация событий
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5157,7 +5157,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261114T080000Z
 DTEND;VALUE=DATE-TIME:20261114T090000Z
 DTSTAMP:20261102T042100Z
-UID:cbe63fea5708da377646e55ed22b705a@bitrix
+UID:806c0ae5d21ce8bb11eb4a25e13b40a3@bitrix
 SUMMARY:Сервис и туризм
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5169,7 +5169,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261109T050000Z
 DTEND;VALUE=DATE-TIME:20261109T070000Z
 DTSTAMP:20261102T043000Z
-UID:d199023ac17c1860d6a0d10059b05dfc@bitrix
+UID:32686acf1f17687a4d98b7d7fbb7b803@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5181,7 +5181,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261103T043000Z
 DTEND;VALUE=DATE-TIME:20261103T053000Z
 DTSTAMP:20261102T091300Z
-UID:a5e34024e1d0a5c6441ba6bc0428158e@bitrix
+UID:828f1e6cf30b62dbf7ea0e4af0e6e18a@bitrix
 SUMMARY:совещание шя
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5193,7 +5193,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261110T103000Z
 DTEND;VALUE=DATE-TIME:20261110T123000Z
 DTSTAMP:20261105T012400Z
-UID:c9a32b333b6aa7df4ed705e7145cee18@bitrix
+UID:32f4cbb37fb4daf5d744eb3a4e12616e@bitrix
 SUMMARY:гейм дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5205,7 +5205,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261110T050000Z
 DTEND;VALUE=DATE-TIME:20261110T070000Z
 DTSTAMP:20261103T025600Z
-UID:94adc4b5c50b6209830a37edd72841f9@bitrix
+UID:fa1dc0fb875421f36300a732ed19f22a@bitrix
 SUMMARY:Гейм-дизайн Занятия ШЯ
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5217,7 +5217,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261103T073000Z
 DTEND;VALUE=DATE-TIME:20261103T090000Z
 DTSTAMP:20261103T031100Z
-UID:ae53b3481f07733f84f654ffa6c57011@bitrix
+UID:4d0bd81bcc4cff28e224af265d73b28f@bitrix
 SUMMARY:Грантовый конкурс на реализацию бизнес-проектов участников СВО
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5229,7 +5229,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261104T103000Z
 DTEND;VALUE=DATE-TIME:20261104T123000Z
 DTSTAMP:20261103T062100Z
-UID:32ccfd4146b62728e1749f71446c07b6@bitrix
+UID:f0a78b2f5af8b3ca4b58f0ff86ed990e@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5241,7 +5241,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261115T100000Z
 DTEND;VALUE=DATE-TIME:20261115T120000Z
 DTSTAMP:20261105T031700Z
-UID:1f35726fd54d96454d2a6105732ce15a@bitrix
+UID:b0844dc9f4e701c8fe516ec7d78adfa6@bitrix
 SUMMARY:Дипломатия и международные отношения
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5253,7 +5253,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261115T070000Z
 DTEND;VALUE=DATE-TIME:20261115T093000Z
 DTSTAMP:20261105T031900Z
-UID:0aeb750cc6ad57c88138006a433aea0e@bitrix
+UID:0e9761d5460ecd405922da2cbb94bf76@bitrix
 SUMMARY:Дипломатия и международные отношения
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5265,7 +5265,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261106T040000Z
 DTEND;VALUE=DATE-TIME:20261106T100000Z
 DTSTAMP:20261105T041100Z
-UID:befac855cf371768c48a45a2505a9463@bitrix
+UID:5dfb1a99cf50a1df1a75edb7d71b852a@bitrix
 SUMMARY:Ф // Открытая конференция по воспитанию «Ямолод.конф» // Новожилова //
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5277,7 +5277,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261106T100000Z
 DTEND;VALUE=DATE-TIME:20261106T110000Z
 DTSTAMP:20261105T041200Z
-UID:c66cd1f9a4b95b90d325798dee90da20@bitrix
+UID:fa368c060a14ff43bd8aef56d96248b1@bitrix
 SUMMARY:Cовещание с участием зам. ДАА.
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5289,7 +5289,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261106T110000Z
 DTEND;VALUE=DATE-TIME:20261106T170000Z
 DTSTAMP:20261105T041200Z
-UID:1a999ba15ae829c8bfbe2583f1e6a066@bitrix
+UID:65ae3d84a030c5eb5f0fb192a93869c7@bitrix
 SUMMARY:Ф // Открытая конференция по воспитанию «Ямолод.конф» // Новожилова //
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5301,7 +5301,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261105T140000Z
 DTEND;VALUE=DATE-TIME:20261105T160000Z
 DTSTAMP:20261105T065500Z
-UID:fa4338d1194a380255066630b1b310ca@bitrix
+UID:3fef459e9dce6fe4ba547f3e63102e3b@bitrix
 SUMMARY:Организация событий (Занятия ШЯ)
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5313,7 +5313,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261121T060000Z
 DTEND;VALUE=DATE-TIME:20261121T100000Z
 DTSTAMP:20261118T081000Z
-UID:be2fd633fbc7ea73e5ee3d97057b6a76@bitrix
+UID:c01dc9c320500c52b9d87bbae04fd243@bitrix
 SUMMARY:Школа Ямолод. Атмосфера
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5325,7 +5325,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261121T100000Z
 DTEND;VALUE=DATE-TIME:20261121T140000Z
 DTSTAMP:20261113T102700Z
-UID:63a790dbaf7ddb3aba44d25b2719fd9f@bitrix
+UID:9a3823f95ee5a0211b7fe6aa3d618d8a@bitrix
 SUMMARY:Граф.дизайн, ИЗО
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5337,7 +5337,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261123T050000Z
 DTEND;VALUE=DATE-TIME:20261123T070000Z
 DTSTAMP:20261105T070300Z
-UID:14c9ca5f2547b03fdf69d3b8e534dd52@bitrix
+UID:893c5bb377f5b7af2da40c7f2369094d@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5349,7 +5349,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261216T060000Z
 DTEND;VALUE=DATE-TIME:20261216T080000Z
 DTSTAMP:20261109T090800Z
-UID:f6429fa3c175805482b32a5a74359aaf@bitrix
+UID:b459808b325c5d11fcb9449975cb2e06@bitrix
 SUMMARY:ИЗО
 DESCRIPTION:
 LOCATION:Арт-резидениция «Студия звукозаписи»
@@ -5361,7 +5361,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261219T090000Z
 DTEND;VALUE=DATE-TIME:20261219T103000Z
 DTSTAMP:20261109T091300Z
-UID:d284149e409dde07a2202d444f0ea54b@bitrix
+UID:43ad7f6cdc0e26287af1aef41375e1a8@bitrix
 SUMMARY:Граф.дизайн, ИЗО
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5373,7 +5373,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261205T080000Z
 DTEND;VALUE=DATE-TIME:20261205T130000Z
 DTSTAMP:20261109T094600Z
-UID:59d359487a701a205bceb2c884be1724@bitrix
+UID:ee1efe3638893a188de41fdef0dd239e@bitrix
 SUMMARY:Студия "Так"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5385,7 +5385,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261227T080000Z
 DTEND;VALUE=DATE-TIME:20261227T120000Z
 DTSTAMP:20261109T094900Z
-UID:84d1c078354f613cea79a29a440bcacc@bitrix
+UID:a6d0f096582b7ea5257eea8f0a34e123@bitrix
 SUMMARY:Студия "Так"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5397,7 +5397,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261113T093000Z
 DTEND;VALUE=DATE-TIME:20261113T103000Z
 DTSTAMP:20261111T101300Z
-UID:e0bef88eb0ab557dc5371b2fd131bb17@bitrix
+UID:c6f62d36c9df03ed63b31eb2c7c5a3cc@bitrix
 SUMMARY:Сбор команды Ямальского арт-фестиваля
 DESCRIPTION:
 LOCATION:
@@ -5409,7 +5409,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261112T140000Z
 DTEND;VALUE=DATE-TIME:20261112T170000Z
 DTSTAMP:20261111T082300Z
-UID:7e58934602bed95da75b1c2ff76febb3@bitrix
+UID:e69696e9ebde9390f4c8c0d68160ba40@bitrix
 SUMMARY:Звёздный кадр
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5421,7 +5421,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261112T040000Z
 DTEND;VALUE=DATE-TIME:20261112T050000Z
 DTSTAMP:20261112T005600Z
-UID:a1fa493a984da664e1994c183d4cd91e@bitrix
+UID:4d738e4f5786aafc0392bda042981c92@bitrix
 SUMMARY:Съемка НР
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5433,7 +5433,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261115T120000Z
 DTEND;VALUE=DATE-TIME:20261115T170000Z
 DTSTAMP:20261112T063300Z
-UID:0333153bc136cc4aa2a286b7aff5e5b2@bitrix
+UID:b7630370d9f77d0615d6915cf0d16ef1@bitrix
 SUMMARY:Дискотека «Культурный квартал»
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5445,7 +5445,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261124T050000Z
 DTEND;VALUE=DATE-TIME:20261124T060000Z
 DTSTAMP:20261112T065400Z
-UID:8bcd1cff7be53253d160a53678e4e5f6@bitrix
+UID:7b1ec552c69ef98f68fe74a14192608c@bitrix
 SUMMARY:Р // Командообразующее мероприятие для работающих стажеров проекта «Ямолод.Стажировка»
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5457,7 +5457,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261124T070000Z
 DTEND;VALUE=DATE-TIME:20261124T140000Z
 DTSTAMP:20261120T085500Z
-UID:202ca7196801d0f85656ea5efeaf8640@bitrix
+UID:08216619f3a7f4b69dd236fa2e0ee450@bitrix
 SUMMARY:Р// Совместное заседание консультативного совета по вопросам этноконфессиональной политики при Губернаторе ЯНАО и рабочей группы при Правительстве ЯНАО по делам казачества // Елисеева ДВП // [Занят]
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5469,7 +5469,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261206T140000Z
 DTEND;VALUE=DATE-TIME:20261206T170000Z
 DTSTAMP:20261116T070500Z
-UID:f92ebbebbac75f75238d07bd06f3d720@bitrix
+UID:959232038e4a5d358beb40277c264cc4@bitrix
 SUMMARY:Резидент Анна Ноздрина Плотницкая
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5481,7 +5481,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261117T160000Z
 DTEND;VALUE=DATE-TIME:20261117T183000Z
 DTSTAMP:20261117T061500Z
-UID:6ac753069a8c1dee4cef12db65c802e2@bitrix
+UID:b240672d6674909773448df1b33b9386@bitrix
 SUMMARY:Форум молодежи коренных малочисленных народов Север
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5493,7 +5493,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261208T103000Z
 DTEND;VALUE=DATE-TIME:20261208T123000Z
 DTSTAMP:20261207T062400Z
-UID:cfe02e5110c1fe876e85cbdee686f1f4@bitrix
+UID:3926c9b632f294f8a6d204273934d125@bitrix
 SUMMARY:граф- дизайн 2 год (занятия ШЯ)
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TH,TU;UNTIL=20270601;WKST=MO
@@ -5506,7 +5506,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261118T033000Z
 DTEND;VALUE=DATE-TIME:20261118T133000Z
 DTSTAMP:20261117T130800Z
-UID:0f1a20d03d2bdb0ffe1ca7321a070194@bitrix
+UID:2efee5eb5939d252ed69d2f9a1783ffd@bitrix
 SUMMARY:Форум молодежи коренных малочисленных народов Севера, Сибири и Дальнего Востока Российской Федерации «Российский Север»
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5518,7 +5518,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261221T050000Z
 DTEND;VALUE=DATE-TIME:20261221T070000Z
 DTSTAMP:20261118T075100Z
-UID:369bb1b9d6f7084b221eee2bde37f82b@bitrix
+UID:3609ed4f63664a7c0175c3a43fd41eff@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5530,7 +5530,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261221T103000Z
 DTEND;VALUE=DATE-TIME:20261221T123000Z
 DTSTAMP:20261118T075100Z
-UID:39981de50d940b330ee6c85682a64c11@bitrix
+UID:ba4570433bdb27cf36c4aa68422db542@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5542,7 +5542,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261123T041500Z
 DTEND;VALUE=DATE-TIME:20261123T043500Z
 DTSTAMP:20261118T075900Z
-UID:98ed1e17b019d33b3f1560732561aa3d@bitrix
+UID:dd4e0717a75f96d435f18f9e49f19532@bitrix
 SUMMARY:Встреча учреждения МЦ Ямолод
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5554,7 +5554,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261119T060000Z
 DTEND;VALUE=DATE-TIME:20261119T074500Z
 DTSTAMP:20261203T063400Z
-UID:95bb19ccbe24c8d44b7b1d18f71d7123@bitrix
+UID:c4e0eb505ccacc7ed9faaf70006c6804@bitrix
 SUMMARY:Граф-дизайн 1 год 1 группа (занятия ШЯ)
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=TU,TH;UNTIL=20270601;WKST=MO
@@ -5567,7 +5567,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261119T103000Z
 DTEND;VALUE=DATE-TIME:20261119T110000Z
 DTSTAMP:20261119T071200Z
-UID:499867c09675ccfd0f9e110e275226fa@bitrix
+UID:196aba2b8eb60e680618ccc207da5d0e@bitrix
 SUMMARY:Сбор команды Ямальского арт-фестиваля
 DESCRIPTION:
 LOCATION:Конференц-зал Хаба
@@ -5579,7 +5579,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261204T040000Z
 DTEND;VALUE=DATE-TIME:20261204T093000Z
 DTSTAMP:20261120T074200Z
-UID:bc87dd58c99135623da38893f76d51ec@bitrix
+UID:91127f510977e70f9c155827c39bdf79@bitrix
 SUMMARY:Проект "Высшая школа управления в сфере культуры"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5591,7 +5591,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261201T040000Z
 DTEND;VALUE=DATE-TIME:20261201T163000Z
 DTSTAMP:20261120T074300Z
-UID:86a44735eba50442e3f127fc18235327@bitrix
+UID:bdb9fea640ee36d7d5b58b5ed0d68668@bitrix
 SUMMARY:Застройка Проект "Высшая школа управления в сфере культуры"
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5603,7 +5603,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261126T093000Z
 DTEND;VALUE=DATE-TIME:20261126T103000Z
 DTSTAMP:20261126T024300Z
-UID:4e3a831171931864672182f67ce1de49@bitrix
+UID:21ca0574287703dbd79bb63fc65b5261@bitrix
 SUMMARY:Сбор команды Ямальского арт-фестиваля
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5615,7 +5615,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261207T041500Z
 DTEND;VALUE=DATE-TIME:20261207T043500Z
 DTSTAMP:20261124T094300Z
-UID:b99f594fcdaea9ea81490be7a28d3088@bitrix
+UID:a02d45c92e86222ed615c287d48f4ce9@bitrix
 SUMMARY:Встреча учреждения МЦ Ямолод
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5627,7 +5627,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261206T100000Z
 DTEND;VALUE=DATE-TIME:20261206T130000Z
 DTSTAMP:20261204T132600Z
-UID:b4acb24b8eaea704a5e631f11d31ac14@bitrix
+UID:3d814f096bc691c3a8466209315d480b@bitrix
 SUMMARY:Дипломатия
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5639,7 +5639,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261213T090000Z
 DTEND;VALUE=DATE-TIME:20261213T140000Z
 DTSTAMP:20261201T072000Z
-UID:83198e2e6298d2f70c4b250b52e954e8@bitrix
+UID:258787118e0b35788f70d9f18b8b27e7@bitrix
 SUMMARY:Студия ТАК (Юлия Ластавляк)
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5651,7 +5651,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261210T100000Z
 DTEND;VALUE=DATE-TIME:20261210T110000Z
 DTSTAMP:20261207T062400Z
-UID:9bccb70562b88c1ea681d8ba819849e0@bitrix
+UID:6357b9db9b4c0fa11e0704933f35061e@bitrix
 SUMMARY:Региональный фестиваль авторской игропрактики
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5663,7 +5663,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261203T110000Z
 DTEND;VALUE=DATE-TIME:20261203T120000Z
 DTSTAMP:20261203T062500Z
-UID:852d0dccca1f105f2041ffb50449166b@bitrix
+UID:054604261d7c11c27103e40a54f996e1@bitrix
 SUMMARY:Сбор команды Ямальского арт-фестиваля
 DESCRIPTION:
 LOCATION:Конференц-зал Хаба
@@ -5675,7 +5675,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20270111T050000Z
 DTEND;VALUE=DATE-TIME:20270111T070000Z
 DTSTAMP:20261203T063600Z
-UID:a170bb13cef92ad9d3c09479a7850762@bitrix
+UID:3fa226851e6a897d0d4ad5844ae114fa@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5687,7 +5687,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20270111T103000Z
 DTEND;VALUE=DATE-TIME:20270111T123000Z
 DTSTAMP:20261203T063600Z
-UID:d1980037509fb1323d6047e5d40fee35@bitrix
+UID:4a8638b09af27fa4ca1e83a881005e41@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5699,7 +5699,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261207T050000Z
 DTEND;VALUE=DATE-TIME:20261207T070000Z
 DTSTAMP:20261203T064300Z
-UID:d5d7d5187d347a6ad9d3ffba354331ce@bitrix
+UID:b21255ead4b21524651d78c02f0c3aee@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резидениция «Студия звукозаписи»
@@ -5711,7 +5711,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261207T103000Z
 DTEND;VALUE=DATE-TIME:20261207T123000Z
 DTSTAMP:20261203T064400Z
-UID:d7f6e47e78933d656fda8246871aa52d@bitrix
+UID:c74859752d3a0d1b85476ffc6f2c3b6d@bitrix
 SUMMARY:Гейм-дизайн
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5723,7 +5723,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261225T103000Z
 DTEND;VALUE=DATE-TIME:20261225T123000Z
 DTSTAMP:20261203T070000Z
-UID:73285e73d84d6fec749562c10c9ff5f1@bitrix
+UID:750a9b91b505a493c56243086f0003b8@bitrix
 SUMMARY:ИЗО
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5735,7 +5735,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261226T090000Z
 DTEND;VALUE=DATE-TIME:20261226T120000Z
 DTSTAMP:20261208T111400Z
-UID:8f4db9d81c8ad2d473799b223891a4cb@bitrix
+UID:7cad40aa65d60f2c8dd9e263cdc46a3f@bitrix
 SUMMARY:Школа Ямолод
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5747,7 +5747,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261204T110000Z
 DTEND;VALUE=DATE-TIME:20261204T120000Z
 DTSTAMP:20261204T062000Z
-UID:e6395c064b6767bace3953e126cec863@bitrix
+UID:78eadf558b87ed127395a0fc34771c07@bitrix
 SUMMARY:Совещание
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
@@ -5759,7 +5759,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261207T130000Z
 DTEND;VALUE=DATE-TIME:20261207T150000Z
 DTSTAMP:20261207T062300Z
-UID:391fc16afce0d5a7ed8deb8af71696fb@bitrix
+UID:542936aa6e2dd942531f67e578b14d26@bitrix
 SUMMARY:Граф-дизайн 1 год 2 группа (занятия ШЯ)
 DESCRIPTION:
 RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=FR,MO;UNTIL=20270531;WKST=MO
@@ -5772,7 +5772,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE-TIME:20261207T123000Z
 DTEND;VALUE=DATE-TIME:20261207T130000Z
 DTSTAMP:20261207T075500Z
-UID:751df5c2274f2ce66c374d2a822a441a@bitrix
+UID:b4f0706cf715b6d9697e24d93771a434@bitrix
 SUMMARY:Совещание
 DESCRIPTION:
 LOCATION:Арт-резиденция «Медиа-студия»
